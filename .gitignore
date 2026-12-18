@@ -1,0 +1,38 @@
+# Gradle / build
+.gradle/
+build/
+**/build/
+.kotlin/
+captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Local config and secrets
+local.properties
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+.vscode/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Large model files (fetched by scripts/fetch_models.sh)
+**/whisper_tiny_encoder_fp32.onnx
+models_cache/
+
+# Generated datasets
+datasets/
+
+# Agent scratch
+.superpowers/
