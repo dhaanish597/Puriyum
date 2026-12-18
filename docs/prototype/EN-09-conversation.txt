@@ -1,0 +1,93 @@
+Prototype board: EN 09 Conversation
+
+Visible strings, in document order:
+    1. At the pharmacy
+    2. Both voices handled on this phone
+    3. Show them
+    4. I need my BP tablet
+    5. I need my BP tablet
+    6. Spoken aloud · you confirmed
+    7. Pharmacist · live caption
+    8. This tablet? It's 5 mg, right?
+    9. This tablet? The 5 mg one, right?
+   10. Listening to them, offline
+   11. Quick reply
+   12. Yes
+   13. No
+   14. Please wait
+   15. Speak again
+
+Accessibility labels (aria-label):
+  - Back to speak
+
+Colours used (hex, count):
+  #1E8E5A x10
+  #141414 x7
+  #FFFFFF x7
+  #E6E4DC x4
+  #145C3B x3
+  #3A3200 x3
+  #4A4945 x3
+  #FAFAF7 x2
+  #F5C400 x2
+  #E3F4EA x2
+  #DAD8CF x2
+  #000 x1
+  #B9E0C9 x1
+
+font-size values:
+  12px (x3)
+  13px (x3)
+  14px (x3)
+  16px (x2)
+  22px (x2)
+  17px (x1)
+  19px (x1)
+
+font-weight values:
+  700 (x7)
+  800 (x5)
+  600 (x1)
+
+height values:
+  10px (x2)
+  18px (x2)
+  44px (x2)
+  6px (x2)
+  8px (x2)
+  12px (x1)
+  14px (x1)
+  16px (x1)
+  60px (x1)
+  844px (x1)
+
+width values:
+  3px (x10)
+  390px (x1)
+  44px (x1)
+
+border-radius values:
+  2px (x10)
+  16px (x3)
+  14px (x2)
+  20px (x1)
+  22px 22px 22px 6px (x1)
+  22px 22px 6px 22px (x1)
+  999px (x1)
+
+gap values:
+  6px (x4)
+  2px (x3)
+  10px (x2)
+  12px (x2)
+  14px (x1)
+  3px (x1)
+  8px (x1)
+
+padding values:
+  14px 16px (x2)
+  0 12px (x1)
+  12px 16px 24px (x1)
+  18px 16px (x1)
+  20px 20px 12px (x1)
+  8px 14px (x1)

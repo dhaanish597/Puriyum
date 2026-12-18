@@ -1,0 +1,102 @@
+Prototype board: 11 Quick phrase board
+
+Visible strings, in document order:
+    1. வார்த்தை பலகை
+    2. Tired today? Tap and Puriyum says it.
+    3. Tap any phrase to say it
+    4. எல்லாம்
+    5. மருந்து
+    6. தேவை
+    7. குடும்பம்
+    8. நீ
+    9. தண்ணீர் வேணும்
+   10. I need water
+   11. மா
+   12. CONFIRM
+   13. BP மாத்திரை வேணும்
+   14. My BP tablet
+   15. போ
+   16. மகனுக்கு போன் பண்ணுங்க
+   17. Call my son
+   18. வ
+   19. CONFIRM
+   20. எனக்கு வலிக்குது
+   21. I am in pain
+   22. க
+   23. கழிவறை போகணும்
+   24. I need the toilet
+   25. ந
+   26. நன்றி
+   27. Thank you
+   28. மெ
+   29. மெதுவா பேசுங்க
+   30. Please speak slowly
+   31. வீ
+   32. வீட்டுக்கு போகணும்
+   33. I want to go home
+   34. Speak
+   35. Phrases
+   36. History
+   37. Privacy
+
+Accessibility labels (aria-label):
+  - Main
+
+Colours used (hex, count):
+  #141414 x25
+  #4A4945 x17
+  #FFFFFF x13
+  #E6E4DC x9
+  #DAD8CF x3
+  #FDE3E1 x2
+  #9B1C14 x2
+  #000 x1
+  #FAFAF7 x1
+  #F1EFE8 x1
+  #F5C400 x1
+
+font-size values:
+  12px (x12)
+  26px (x9)
+  16px (x8)
+  13px (x4)
+  10px (x2)
+  14px (x1)
+  15px (x1)
+
+font-weight values:
+  800 (x20)
+  700 (x5)
+  600 (x3)
+
+height values:
+  30px (x4)
+  844px (x1)
+
+width values:
+  100% (x8)
+  56px (x4)
+  390px (x1)
+
+border-radius values:
+  20px (x8)
+  999px (x6)
+  15px (x1)
+  16px (x1)
+
+gap values:
+  6px (x9)
+  4px (x4)
+  10px (x2)
+  12px (x1)
+  2px (x1)
+
+padding values:
+  14px (x8)
+  0 4px (x4)
+  6px 0 (x4)
+  3px 7px (x2)
+  10px 14px (x1)
+  14px 20px 16px (x1)
+  20px 20px 0 (x1)
+  8px 8px 14px (x1)

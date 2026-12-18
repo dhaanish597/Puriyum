@@ -1,0 +1,105 @@
+Prototype board: 07 Did you mean?
+
+Visible strings, in document order:
+    1. இதுவா சொன்னீங்க?
+    2. Did you mean one of these? Tap the right one.
+    3. MEDICINE
+    4. Strong match
+    5. எனக்கு BP மாத்திரை வேணும்
+    6. I need my BP tablet
+    7. PHRASE
+    8. Possible
+    9. எனக்கு வலிக்குது
+   10. I am in pain
+   11. PHRASE
+   12. Unlikely
+   13. தண்ணீர் வேணும்
+   14. I need water
+   15. Puriyum only speaks after you choose. It never guesses out loud.
+   16. None of these
+   17. சொல்லு · Say it
+
+Accessibility labels (aria-label):
+  - Back to speak
+  - Play what I said
+
+Colours used (hex, count):
+  #141414 x40
+  #4A4945 x9
+  #FFFFFF x8
+  #E6E4DC x6
+  #ECE9E0 x3
+  #F1EFE8 x2
+  #B9B6AC x2
+  #000 x1
+  #FAFAF7 x1
+  #FFF3C4 x1
+  #FDE3E1 x1
+  #9B1C14 x1
+  #2E2D2A x1
+  #DAD8CF x1
+
+font-size values:
+  11px (x3)
+  12px (x3)
+  14px (x3)
+  22px (x3)
+  13px (x1)
+  15px (x1)
+  16px (x1)
+  17px (x1)
+  30px (x1)
+
+font-weight values:
+  800 (x7)
+  700 (x5)
+
+height values:
+  6px (x8)
+  12px (x4)
+  8px (x4)
+  10px (x3)
+  14px (x3)
+  16px (x2)
+  18px (x2)
+  20px (x2)
+  44px (x2)
+  60px (x2)
+  22px (x1)
+  24px (x1)
+  28px (x1)
+  4px (x1)
+  844px (x1)
+
+width values:
+  3px (x28)
+  100% (x9)
+  44px (x2)
+  18% (x1)
+  390px (x1)
+  41% (x1)
+  86% (x1)
+
+border-radius values:
+  2px (x28)
+  3px (x6)
+  14px (x4)
+  20px (x3)
+  999px (x3)
+  18px (x2)
+
+gap values:
+  10px (x3)
+  6px (x3)
+  12px (x1)
+  16px (x1)
+  3px (x1)
+  4px (x1)
+  8px (x1)
+
+padding values:
+  14px 16px (x3)
+  3px 8px (x3)
+  0 12px (x1)
+  12px (x1)
+  20px 20px 28px (x1)

@@ -1,0 +1,93 @@
+Prototype board: 14 Offline and privacy
+
+Visible strings, in document order:
+    1. தனியுரிமை
+    2. Everything Puriyum does stays on this phone
+    3. No internet needed
+    4. The app has no internet permission at all.
+    5. Voice recordings
+    6. 48, on this phone
+    7. Personal voice model
+    8. On the AI chip
+    9. Live captions
+   10. On device
+   11. Tamil voice output
+   12. On device
+   13. Move model to his own phone
+   14. Set up on the clinic phone, then scan to copy it phone to phone. No internet, no cloud.
+   15. அனைத்தையும் நீக்கு · Delete everything
+   16. Speak
+   17. Phrases
+   18. History
+   19. Privacy
+
+Accessibility labels (aria-label):
+  - Main
+
+Colours used (hex, count):
+  #141414 x23
+  #FFFFFF x13
+  #4A4945 x11
+  #1E8E5A x4
+  #EFEDE6 x3
+  #F5C400 x2
+  #E6E4DC x2
+  #9B1C14 x2
+  #000 x1
+  #FAFAF7 x1
+  #D6D3C9 x1
+  #FFF3C4 x1
+  #3A3200 x1
+
+font-size values:
+  12px (x5)
+  13px (x5)
+  14px (x5)
+  15px (x2)
+  17px (x1)
+  26px (x1)
+
+font-weight values:
+  600 (x7)
+  800 (x5)
+  700 (x4)
+
+height values:
+  10px (x4)
+  30px (x4)
+  48px (x1)
+  52px (x1)
+  72px (x1)
+  844px (x1)
+
+width values:
+  10px (x4)
+  56px (x4)
+  390px (x1)
+  48px (x1)
+  72px (x1)
+
+border-radius values:
+  2px (x25)
+  5px (x4)
+  16px (x2)
+  18px (x2)
+  12px (x1)
+  15px (x1)
+  20px (x1)
+
+gap values:
+  12px (x5)
+  4px (x5)
+  14px (x2)
+  2px (x2)
+  3px (x1)
+
+padding values:
+  12px 14px (x4)
+  6px 0 (x4)
+  14px (x1)
+  16px (x1)
+  20px 20px 12px (x1)
+  8px (x1)
+  8px 8px 14px (x1)

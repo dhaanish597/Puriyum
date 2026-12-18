@@ -1,0 +1,94 @@
+Prototype board: EN 11 Quick phrase board
+
+Visible strings, in document order:
+    1. Phrase board
+    2. Tired today? Tap and Puriyum says it.
+    3. Tap any phrase to say it
+    4. All
+    5. Health
+    6. Needs
+    7. Family
+    8. W
+    9. I need water
+   10. BP
+   11. CONFIRM
+   12. My BP tablet
+   13. C
+   14. Call my son
+   15. P
+   16. CONFIRM
+   17. I am in pain
+   18. T
+   19. I need the toilet
+   20. TY
+   21. Thank you
+   22. S
+   23. Please speak slowly
+   24. H
+   25. I want to go home
+   26. Speak
+   27. Phrases
+   28. History
+   29. Privacy
+
+Accessibility labels (aria-label):
+  - Main
+
+Colours used (hex, count):
+  #141414 x25
+  #FFFFFF x13
+  #4A4945 x9
+  #E6E4DC x9
+  #DAD8CF x3
+  #FDE3E1 x2
+  #9B1C14 x2
+  #000 x1
+  #FAFAF7 x1
+  #F1EFE8 x1
+  #F5C400 x1
+
+font-size values:
+  26px (x9)
+  16px (x8)
+  12px (x4)
+  13px (x4)
+  10px (x2)
+  14px (x1)
+  15px (x1)
+
+font-weight values:
+  800 (x20)
+  700 (x5)
+  600 (x3)
+
+height values:
+  30px (x4)
+  844px (x1)
+
+width values:
+  100% (x8)
+  56px (x4)
+  390px (x1)
+
+border-radius values:
+  20px (x8)
+  999px (x6)
+  15px (x1)
+  16px (x1)
+
+gap values:
+  6px (x9)
+  4px (x4)
+  10px (x2)
+  12px (x1)
+  2px (x1)
+
+padding values:
+  14px (x8)
+  0 4px (x4)
+  6px 0 (x4)
+  3px 7px (x2)
+  10px 14px (x1)
+  14px 20px 16px (x1)
+  20px 20px 0 (x1)
+  8px 8px 14px (x1)

@@ -1,0 +1,75 @@
+Prototype board: 08 Medicine check
+
+Visible strings, in document order:
+    1. SAFETY CHECK
+    2. மருந்து பற்றியது. உறுதி செய்யுங்கள்.
+    3. This is about medicine. Please confirm before Puriyum says it out loud.
+    4. Puriyum will say
+    5. எனக்கு BP மாத்திரை வேணும்
+    6. I need my BP tablet
+    7. Clear Tamil voice, at a calm speed
+    8. Medicine, pain and emergency phrases always wait for your tap. A wrong word here could hurt you.
+    9. ஆமாம், சொல்லு · Yes
+   10. இல்லை · No, go back
+
+Accessibility labels (aria-label):
+  - Back
+
+Colours used (hex, count):
+  #FFFFFF x7
+  #141414 x5
+  #9B1C14 x4
+  #4A4945 x3
+  #000 x1
+  #FAFAF7 x1
+  #FFE7E4 x1
+  #5B5A55 x1
+  #FDE3E1 x1
+  #5E120C x1
+  #1E8E5A x1
+
+font-size values:
+  13px (x3)
+  14px (x1)
+  15px (x1)
+  17px (x1)
+  19px (x1)
+  22px (x1)
+  24px (x1)
+  32px (x1)
+
+font-weight values:
+  800 (x5)
+  600 (x2)
+  700 (x1)
+
+height values:
+  44px (x1)
+  56px (x1)
+  64px (x1)
+  76px (x1)
+  844px (x1)
+
+width values:
+  390px (x1)
+  44px (x1)
+  56px (x1)
+
+border-radius values:
+  14px (x2)
+  24px (x2)
+  18px (x1)
+  22px (x1)
+
+gap values:
+  10px (x3)
+  14px (x2)
+  12px (x1)
+  18px (x1)
+  8px (x1)
+
+padding values:
+  12px 14px (x1)
+  22px 20px (x1)
+  22px 20px 26px (x1)
+  24px 20px 28px (x1)

@@ -1,0 +1,90 @@
+Prototype board: 03 Choose phrases
+
+Visible strings, in document order:
+    1. 2 / 5
+    2. தினமும் சொல்லும் வார்த்தைகள்
+    3. Pick the phrases you say most. Your therapist can help.
+    4. மருந்து · Health
+    5. தேவை · Needs
+    6. குடும்பம் · Family
+    7. உணர்வு · Feelings
+    8. எனக்கு BP மாத்திரை வேணும்
+    9. I need my BP tablet
+   10. எனக்கு வலிக்குது
+   11. I am in pain
+   12. டாக்டரை கூப்பிடுங்க
+   13. Please call the doctor
+   14. சுகர் டெஸ்ட் பண்ணணும்
+   15. I need a sugar test
+   16. மெதுவா பேசுங்க
+   17. Please speak slowly
+   18. + My own phrase
+   19. + Family-only word
+   20. 24
+   21. / 30
+   22. phrases picked
+   23. Start recording
+
+Accessibility labels (aria-label):
+  - Back
+
+Colours used (hex, count):
+  #141414 x26
+  #FFFFFF x11
+  #4A4945 x6
+  #F5C400 x4
+  #E6E4DC x3
+  #5B5A55 x3
+  #DAD8CF x3
+  #F1EFE8 x2
+  #8A8880 x2
+  #000 x1
+  #FAFAF7 x1
+
+font-size values:
+  13px (x6)
+  14px (x6)
+  17px (x5)
+  15px (x2)
+  26px (x2)
+  12px (x1)
+  18px (x1)
+
+font-weight values:
+  700 (x13)
+  800 (x2)
+  600 (x1)
+
+height values:
+  30px (x5)
+  44px (x1)
+  60px (x1)
+  6px (x1)
+  844px (x1)
+
+width values:
+  100% (x5)
+  30px (x5)
+  390px (x1)
+  40% (x1)
+  44px (x1)
+
+border-radius values:
+  10px (x5)
+  16px (x5)
+  999px (x4)
+  14px (x3)
+  3px (x2)
+  20px (x1)
+
+gap values:
+  12px (x7)
+  2px (x5)
+  8px (x3)
+  16px (x1)
+  4px (x1)
+
+padding values:
+  10px 14px (x5)
+  0 14px (x4)
+  20px 20px 28px (x1)

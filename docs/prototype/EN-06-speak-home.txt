@@ -1,0 +1,97 @@
+Prototype board: EN 06 Speak (home)
+
+Visible strings, in document order:
+    1. Hello
+    2. Murugan
+    3. Offline ready
+    4. 24 phrases learned
+    5. Tap to speak
+    6. Tap and speak your way. Puriyum shows what it heard before it says anything.
+    7. Said often
+    8. Water
+    9. I need water
+   10. Call son
+   11. Call my son
+   12. All phrases
+   13. Open the board
+   14. Speak
+   15. Phrases
+   16. History
+   17. Privacy
+
+Accessibility labels (aria-label):
+  - Therapist and family view
+  - Start listening
+  - Main
+
+Colours used (hex, count):
+  #D6D3C9 x24
+  #4A4945 x10
+  #141414 x6
+  #FFFFFF x5
+  #E6E4DC x5
+  #5B5A55 x2
+  #F5C400 x2
+  #000 x1
+  #FAFAF7 x1
+  #E3F4EA x1
+  #145C3B x1
+  #1E8E5A x1
+  #FFF3C4 x1
+  #F0DC8A x1
+
+font-size values:
+  12px (x7)
+  14px (x3)
+  15px (x3)
+  13px (x2)
+  20px (x1)
+  26px (x1)
+
+font-weight values:
+  700 (x7)
+  600 (x4)
+  800 (x2)
+
+height values:
+  4px (x24)
+  30px (x4)
+  168px (x1)
+  40px (x1)
+  48px (x1)
+  844px (x1)
+  8px (x1)
+
+width values:
+  5px (x24)
+  56px (x4)
+  168px (x1)
+  390px (x1)
+  48px (x1)
+  8px (x1)
+
+border-radius values:
+  3px (x24)
+  16px (x4)
+  999px (x2)
+  15px (x1)
+  4px (x1)
+  84px (x1)
+
+gap values:
+  4px (x8)
+  8px (x2)
+  10px (x1)
+  14px (x1)
+  22px (x1)
+  2px (x1)
+  6px (x1)
+
+padding values:
+  6px 0 (x4)
+  12px 10px (x3)
+  6px 12px (x2)
+  0 20px (x1)
+  0 20px 16px (x1)
+  20px 20px 0 (x1)
+  8px 8px 14px (x1)

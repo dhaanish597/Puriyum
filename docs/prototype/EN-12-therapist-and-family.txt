@@ -1,0 +1,114 @@
+Prototype board: EN 12 Therapist and family
+
+Visible strings, in document order:
+    1. Therapist and family
+    2. PIN locked · Murugan's voice model
+    3. SAMPLE DATA
+    4. 24
+    5. phrases learned
+    6. 21
+    7. understood well
+    8. 3
+    9. need practice
+   10. Re-record these to improve them
+   11. I need a sugar test
+   12. mixed up with "pain"
+   13. Re-record
+   14. I need the toilet
+   15. too few takes
+   16. Re-record
+   17. I want to go home
+   18. often asked twice
+   19. Re-record
+   20. Add to the model
+   21. Teach a new phrase
+   22. Learns in under a minute, on the phone
+   23. Add a family-only word
+   24. His own word for water, pain or home
+   25. Phrases spoken this week
+   26. M
+   27. T
+   28. W
+   29. T
+   30. F
+   31. S
+   32. S
+   33. Send model to his own phone
+
+Accessibility labels (aria-label):
+  - Back
+
+Colours used (hex, count):
+  #4A4945 x15
+  #141414 x12
+  #FFFFFF x12
+  #E6E4DC x8
+  #D6D3C9 x6
+  #5B5A55 x3
+  #F1EFE8 x2
+  #145C3B x2
+  #F5C400 x2
+  #000 x1
+  #FAFAF7 x1
+  #E3F4EA x1
+  #FFF3C4 x1
+  #3A3200 x1
+
+font-size values:
+  12px (x9)
+  11px (x8)
+  16px (x4)
+  13px (x3)
+  14px (x3)
+  28px (x3)
+  15px (x2)
+  20px (x1)
+
+font-weight values:
+  700 (x19)
+  800 (x5)
+  600 (x4)
+
+height values:
+  40px (x5)
+  44px (x2)
+  18px (x1)
+  24px (x1)
+  28px (x1)
+  32px (x1)
+  36px (x1)
+  50px (x1)
+  56px (x1)
+  844px (x1)
+  92px (x1)
+
+width values:
+  100% (x7)
+  40px (x2)
+  390px (x1)
+  44px (x1)
+
+border-radius values:
+  16px (x9)
+  6px (x7)
+  12px (x5)
+  14px (x1)
+  18px (x1)
+  999px (x1)
+
+gap values:
+  4px (x7)
+  12px (x6)
+  2px (x6)
+  8px (x4)
+  1px (x2)
+  10px (x1)
+  14px (x1)
+
+padding values:
+  12px (x5)
+  0 12px (x3)
+  10px 12px (x3)
+  12px 14px (x1)
+  20px 20px 22px (x1)
+  4px 8px (x1)

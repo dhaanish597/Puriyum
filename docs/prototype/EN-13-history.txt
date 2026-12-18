@@ -1,0 +1,96 @@
+Prototype board: EN 13 History
+
+Visible strings, in document order:
+    1. Said today
+    2. What Puriyum said for you today
+    3. Kept only on this phone. Auto-delete after 30 days.
+    4. 6:40 PM
+    5. Call my son
+    6. Spoken
+    7. 11:12 AM
+    8. I need my BP tablet
+    9. Confirmed
+   10. 11:11 AM
+   11. Not clear, asked to repeat
+   12. Stayed quiet
+   13. 11:09 AM
+   14. Please speak slowly
+   15. Spoken
+   16. 8:30 AM
+   17. I need water
+   18. From board
+   19. 7:55 AM
+   20. Thank you
+   21. Spoken
+   22. Speak
+   23. Phrases
+   24. History
+   25. Privacy
+
+Accessibility labels (aria-label):
+  - Auto-delete after 30 days
+  - Main
+
+Colours used (hex, count):
+  #4A4945 x14
+  #FFFFFF x9
+  #E6E4DC x8
+  #141414 x4
+  #E3F4EA x3
+  #145C3B x3
+  #1E8E5A x2
+  #000 x1
+  #FAFAF7 x1
+  #FDE3E1 x1
+  #9B1C14 x1
+  #F1EFE8 x1
+  #FFF3C4 x1
+  #3A3200 x1
+  #F5C400 x1
+
+font-size values:
+  13px (x7)
+  11px (x6)
+  15px (x6)
+  12px (x4)
+  14px (x1)
+  26px (x1)
+
+font-weight values:
+  700 (x12)
+  800 (x8)
+  600 (x4)
+
+height values:
+  30px (x4)
+  26px (x1)
+  32px (x1)
+  844px (x1)
+
+width values:
+  58px (x6)
+  56px (x4)
+  26px (x1)
+  390px (x1)
+  52px (x1)
+
+border-radius values:
+  16px (x8)
+  999px (x6)
+  13px (x1)
+  15px (x1)
+
+gap values:
+  12px (x7)
+  2px (x7)
+  4px (x4)
+  14px (x1)
+  8px (x1)
+
+padding values:
+  10px 14px (x7)
+  4px 8px (x6)
+  6px 0 (x4)
+  20px 20px 12px (x1)
+  3px (x1)
+  8px 8px 14px (x1)

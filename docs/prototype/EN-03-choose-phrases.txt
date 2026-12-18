@@ -1,0 +1,85 @@
+Prototype board: EN 03 Choose phrases
+
+Visible strings, in document order:
+    1. 2 / 5
+    2. Phrases you say every day
+    3. Pick the phrases you say most. Your therapist can help.
+    4. Health
+    5. Needs
+    6. Family
+    7. Feelings
+    8. I need my BP tablet
+    9. I am in pain
+   10. Please call the doctor
+   11. I need a sugar test
+   12. Please speak slowly
+   13. + My own phrase
+   14. + Family-only word
+   15. 24
+   16. / 30
+   17. phrases picked
+   18. Start recording
+
+Accessibility labels (aria-label):
+  - Back
+
+Colours used (hex, count):
+  #141414 x26
+  #FFFFFF x11
+  #F5C400 x4
+  #E6E4DC x3
+  #5B5A55 x3
+  #DAD8CF x3
+  #F1EFE8 x2
+  #8A8880 x2
+  #000 x1
+  #FAFAF7 x1
+  #4A4945 x1
+
+font-size values:
+  14px (x6)
+  17px (x5)
+  15px (x2)
+  26px (x2)
+  12px (x1)
+  13px (x1)
+  18px (x1)
+
+font-weight values:
+  700 (x13)
+  800 (x2)
+  600 (x1)
+
+height values:
+  30px (x5)
+  44px (x1)
+  60px (x1)
+  6px (x1)
+  844px (x1)
+
+width values:
+  100% (x5)
+  30px (x5)
+  390px (x1)
+  40% (x1)
+  44px (x1)
+
+border-radius values:
+  10px (x5)
+  16px (x5)
+  999px (x4)
+  14px (x3)
+  3px (x2)
+  20px (x1)
+
+gap values:
+  12px (x7)
+  2px (x5)
+  8px (x3)
+  16px (x1)
+  4px (x1)
+
+padding values:
+  10px 14px (x5)
+  0 14px (x4)
+  20px 20px 28px (x1)

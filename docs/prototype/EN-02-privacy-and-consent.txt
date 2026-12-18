@@ -1,0 +1,80 @@
+Prototype board: EN 02 Privacy and consent
+
+Visible strings, in document order:
+    1. 1 / 5
+    2. Your voice stays on this phone
+    3. Nothing is uploaded, ever. You can delete it at any time.
+    4. Recorded on the phone
+    5. You say about 30 phrases, twice each.
+    6. Learned on the AI chip
+    7. Your personal model is built right here, in minutes.
+    8. You can delete it anytime
+    9. One tap removes every recording and the model.
+   10. Who is setting up today?
+   11. Myself
+   12. With therapist
+   13. With family
+   14. I agree to record my voice for my own use. I can stop or delete it at any time.
+   15. I agree, continue
+
+Accessibility labels (aria-label):
+  - Back
+
+Colours used (hex, count):
+  #141414 x13
+  #FFFFFF x7
+  #E6E4DC x5
+  #FFF3C4 x5
+  #4A4945 x4
+  #5B5A55 x2
+  #DAD8CF x2
+  #000 x1
+  #FAFAF7 x1
+
+font-size values:
+  14px (x5)
+  16px (x4)
+  15px (x3)
+  13px (x1)
+  19px (x1)
+  26px (x1)
+
+font-weight values:
+  700 (x9)
+  500 (x1)
+  800 (x1)
+
+height values:
+  44px (x4)
+  24px (x1)
+  64px (x1)
+  6px (x1)
+  844px (x1)
+
+width values:
+  44px (x4)
+  20% (x1)
+  24px (x1)
+  390px (x1)
+
+border-radius values:
+  14px (x7)
+  18px (x3)
+  3px (x2)
+  16px (x1)
+  20px (x1)
+
+gap values:
+  2px (x6)
+  14px (x3)
+  12px (x2)
+  8px (x2)
+  10px (x1)
+  18px (x1)
+  6px (x1)
+
+padding values:
+  12px 14px (x3)
+  6px (x3)
+  14px (x1)
+  20px 20px 28px (x1)

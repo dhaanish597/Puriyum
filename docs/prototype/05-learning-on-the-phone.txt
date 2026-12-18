@@ -1,0 +1,92 @@
+Prototype board: 05 Learning on the phone
+
+Visible strings, in document order:
+    1. 4 / 5
+    2. உங்கள் குரலை கற்றுக்கொள்கிறது
+    3. Learning your voice, on this phone
+    4. 72%
+    5. Step 3 of 4
+    6. Airplane mode on. Nothing leaves the phone.
+    7. ✓
+    8. Reading your 48 recordings
+    9. 24 phrases, 2 takes each
+   10. ✓
+   11. Turning sound into patterns
+   12. Speech encoder on the AI chip
+   13. 3
+   14. Building your personal model
+   15. Trained on this phone, no cloud
+   16. 4
+   17. Checking every phrase
+   18. Weak phrases get flagged for a re-record
+   19. Preview: move to next stage
+   20. Try 5 test phrases
+
+Accessibility labels (aria-label):
+  - Back
+  - Learning 72 percent done
+
+Colours used (hex, count):
+  #FFFFFF x8
+  #141414 x7
+  #E6E4DC x6
+  #4A4945 x5
+  #5B5A55 x3
+  #F5C400 x2
+  #145C3B x2
+  #1E8E5A x2
+  #000 x1
+  #FAFAF7 x1
+  #ECE9E0 x1
+  #E3F4EA x1
+  #F1EFE8 x1
+  #DAD8CF x1
+
+font-size values:
+  14px (x5)
+  15px (x5)
+  12px (x4)
+  13px (x3)
+  18px (x1)
+  26px (x1)
+  44px (x1)
+
+font-weight values:
+  700 (x8)
+  800 (x6)
+  600 (x1)
+
+height values:
+  32px (x4)
+  44px (x2)
+  180px (x1)
+  60px (x1)
+  6px (x1)
+  844px (x1)
+
+width values:
+  32px (x4)
+  180px (x1)
+  390px (x1)
+  44px (x1)
+  80% (x1)
+
+border-radius values:
+  16px (x8)
+  14px (x2)
+  3px (x2)
+  20px (x1)
+  999px (x1)
+
+gap values:
+  12px (x5)
+  1px (x4)
+  8px (x2)
+  14px (x1)
+  2px (x1)
+  4px (x1)
+
+padding values:
+  9px 14px (x4)
+  20px 20px 24px (x1)
+  8px 14px (x1)

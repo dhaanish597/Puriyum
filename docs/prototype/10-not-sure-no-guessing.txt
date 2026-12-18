@@ -1,0 +1,69 @@
+Prototype board: 10 Not sure, no guessing
+
+Visible strings, in document order:
+    1. Nothing was said out loud
+    2. சரியா புரியலை. இன்னொரு முறை?
+    3. I didn't catch that clearly, so I stayed quiet. Puriyum never guesses out loud.
+    4. மீண்டும் சொல்லுங்கள்
+    5. Say it again, slowly is fine
+    6. தொட்டு சொல்லுங்கள்
+    7. Tap a phrase on the board instead
+    8. புதிய வார்த்தை
+    9. Teach this as a new phrase later
+
+Accessibility labels (aria-label):
+  - Close
+
+Colours used (hex, count):
+  #141414 x9
+  #FFFFFF x4
+  #4A4945 x3
+  #DAD8CF x2
+  #F1EFE8 x2
+  #000 x1
+  #FAFAF7 x1
+  #E6E4DC x1
+  #5B5A55 x1
+  #FFF3C4 x1
+  #F5C400 x1
+  #D6D3C9 x1
+
+font-size values:
+  13px (x4)
+  18px (x3)
+  17px (x1)
+  30px (x1)
+
+font-weight values:
+  800 (x4)
+  700 (x1)
+
+height values:
+  48px (x3)
+  44px (x1)
+  844px (x1)
+  96px (x1)
+
+width values:
+  48px (x3)
+  390px (x1)
+  44px (x1)
+  96px (x1)
+
+border-radius values:
+  16px (x3)
+  20px (x3)
+  14px (x1)
+  32px (x1)
+
+gap values:
+  14px (x3)
+  2px (x3)
+  10px (x1)
+  18px (x1)
+  20px (x1)
+  8px (x1)
+
+padding values:
+  16px (x3)
+  20px 20px 28px (x1)

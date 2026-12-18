@@ -1,0 +1,31 @@
+{
+  "description": "transformers.WhisperFeatureExtractor() output for the fixture WAV; see generate_golden.py header",
+  "wavFile": "noise_3000ms.wav",
+  "sampleCount": 48000,
+  "sampleScaling": "float32 sample = int16 / 32768.0",
+  "binFile": "whisper_logmel_noise_3000ms.bin",
+  "binFormat": "float32 little-endian, row-major, shape [80, 3000] (mel bin major)",
+  "shape": [
+    80,
+    3000
+  ],
+  "framesTouchingRealAudio": 302,
+  "firstConstantFrameIndex": 302,
+  "paddedFrameConstant": -1.1399102210998535,
+  "globalMaxLog10BeforeClamp": -0.5596408866594604,
+  "clampFloorLog10": -8.55964088665946,
+  "min": -1.1399102210998535,
+  "max": 0.8600897789001465,
+  "firstFrameFirst8": [
+    0.3547412157058716,
+    0.17903870344161987,
+    0.20646411180496216,
+    0.3258553743362427,
+    0.2510071396827698,
+    0.6323283910751343,
+    0.7111406326293945,
+    0.701937735080719
+  ],
+  "numpyReimplementationMaxAbsDiff": 6.507426819624129e-08,
+  "melFilterBin": "core/dsp/src/main/resources/whisper_mel_80.bin"
+}

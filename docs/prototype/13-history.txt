@@ -1,0 +1,102 @@
+Prototype board: 13 History
+
+Visible strings, in document order:
+    1. இன்று பேசியது
+    2. What Puriyum said for you today
+    3. Kept only on this phone. Auto-delete after 30 days.
+    4. 6:40 PM
+    5. மகனுக்கு போன் பண்ணுங்க
+    6. Call my son
+    7. Spoken
+    8. 11:12 AM
+    9. எனக்கு BP மாத்திரை வேணும்
+   10. I need my BP tablet
+   11. Confirmed
+   12. 11:11 AM
+   13. புரியலை
+   14. Not clear, asked to repeat
+   15. Stayed quiet
+   16. 11:09 AM
+   17. மெதுவா பேசுங்க
+   18. Please speak slowly
+   19. Spoken
+   20. 8:30 AM
+   21. தண்ணீர் வேணும்
+   22. I need water
+   23. From board
+   24. 7:55 AM
+   25. நன்றி
+   26. Thank you
+   27. Spoken
+   28. Speak
+   29. Phrases
+   30. History
+   31. Privacy
+
+Accessibility labels (aria-label):
+  - Auto-delete after 30 days
+  - Main
+
+Colours used (hex, count):
+  #4A4945 x20
+  #FFFFFF x9
+  #E6E4DC x8
+  #141414 x4
+  #E3F4EA x3
+  #145C3B x3
+  #1E8E5A x2
+  #000 x1
+  #FAFAF7 x1
+  #FDE3E1 x1
+  #9B1C14 x1
+  #F1EFE8 x1
+  #FFF3C4 x1
+  #3A3200 x1
+  #F5C400 x1
+
+font-size values:
+  12px (x10)
+  13px (x7)
+  11px (x6)
+  15px (x6)
+  14px (x1)
+  26px (x1)
+
+font-weight values:
+  700 (x12)
+  800 (x8)
+  600 (x4)
+
+height values:
+  30px (x4)
+  26px (x1)
+  32px (x1)
+  844px (x1)
+
+width values:
+  58px (x6)
+  56px (x4)
+  26px (x1)
+  390px (x1)
+  52px (x1)
+
+border-radius values:
+  16px (x8)
+  999px (x6)
+  13px (x1)
+  15px (x1)
+
+gap values:
+  12px (x7)
+  2px (x7)
+  4px (x4)
+  14px (x1)
+  8px (x1)
+
+padding values:
+  10px 14px (x7)
+  4px 8px (x6)
+  6px 0 (x4)
+  20px 20px 12px (x1)
+  3px (x1)
+  8px 8px 14px (x1)
