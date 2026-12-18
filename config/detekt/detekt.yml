@@ -1,0 +1,100 @@
+# Strict detekt policy for Puriyum (source of truth 26.1). Builds upon the detekt defaults.
+# Rules that need type resolution (UnsafeCallOnNullableType, GlobalCoroutineUsage, ForbiddenMethodCall) are
+# replaced by syntax-only equivalents (puriyum rule set, ForbiddenImport) because the build runs plain `detekt`.
+# No baseline file is allowed: fix findings instead of suppressing them.
+build:
+  maxIssues: 0
+
+style:
+  ForbiddenImport:
+    active: true
+    # INV-07 and 22.1: no network code anywhere.
+    imports:
+      - value: 'java.net.*'
+        reason: 'INV-04 and INV-07: no network code. A FileProvider helper that needs java.net.URI must use a targeted @Suppress with a reason.'
+      - value: 'okhttp3.*'
+        reason: 'INV-04: no OkHttp.'
+      - value: 'retrofit2.*'
+        reason: 'INV-04: no Retrofit.'
+      - value: 'javax.net.*'
+        reason: 'INV-04: no network code.'
+      - value: 'kotlinx.coroutines.GlobalScope'
+        reason: 'Source of truth 26.5: use a structured scope.'
+  ForbiddenComment:
+    active: true
+    comments:
+      - value: 'TODO:'
+        reason: 'Unfinished work goes to docs/ROADMAP.md.'
+      - value: 'FIXME:'
+        reason: 'Unfinished work goes to docs/ROADMAP.md.'
+      - value: 'STOPSHIP:'
+        reason: 'Unfinished work goes to docs/ROADMAP.md.'
+    allowedPatterns: ''
+  UnusedPrivateMember:
+    active: true
+  MagicNumber:
+    active: true
+    ignoreNumbers: ['-1', '0', '1', '2']
+    ignorePropertyDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+    ignoreConstantDeclaration: true
+    ignoreAnnotation: true
+    ignoreNamedArgument: true
+    ignoreEnums: true
+    ignoreExtensionFunctions: true
+  MaxLineLength:
+    active: true
+    maxLineLength: 120
+  ReturnCount:
+    active: true
+    max: 3
+  WildcardImport:
+    active: true
+
+complexity:
+  LongMethod:
+    active: true
+    threshold: 40
+  LongParameterList:
+    active: true
+    functionThreshold: 8
+    constructorThreshold: 12
+    ignoreDefaultParameters: true
+  CyclomaticComplexMethod:
+    active: true
+    threshold: 12
+  NestedBlockDepth:
+    active: true
+    threshold: 4
+  TooManyFunctions:
+    active: true
+    thresholdInFiles: 20
+    thresholdInClasses: 20
+    thresholdInObjects: 20
+    ignoreOverridden: true
+
+naming:
+  FunctionNaming:
+    active: true
+    ignoreAnnotated: ['Composable']
+  TopLevelPropertyNaming:
+    active: true
+
+exceptions:
+  PrintStackTrace:
+    active: true
+  TooGenericExceptionCaught:
+    active: true
+  SwallowedException:
+    active: true
+
+puriyum:
+  NoNonNullAssertion:
+    active: true
+  NoRunBlocking:
+    active: true
+    excludes: ['**/test/**', '**/androidTest/**']
+  NoHardcodedComposeText:
+    active: true
+    # Only feature modules hold screens, so the rule is limited to their sources (INV-10).
+    includes: ['**/feature/**/src/main/**/*.kt']

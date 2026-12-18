@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A simple sound-wave mark: three vertical bars. -->
+    <path
+        android:fillColor="@color/ic_launcher_foreground"
+        android:pathData="M38,44h6v20h-6z M51,34h6v40h-6z M64,44h6v20h-6z" />
+</vector>

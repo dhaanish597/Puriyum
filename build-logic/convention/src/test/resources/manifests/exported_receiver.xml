@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.puriyum">
+  <application>
+    <activity android:name="app.puriyum.MainActivity" android:exported="true">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <receiver android:name="androidx.profileinstaller.ProfileInstallReceiver" android:exported="true" />
+    <activity android:name="app.puriyum.Deep">
+      <intent-filter>
+        <action android:name="android.intent.action.VIEW" />
+      </intent-filter>
+    </activity>
+    <provider android:name="androidx.core.content.FileProvider" android:exported="true" android:grantUriPermissions="true" />
+  </application>
+</manifest>

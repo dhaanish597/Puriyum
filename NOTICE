@@ -1,0 +1,17 @@
+Puriyum
+Copyright 2026 The Puriyum authors
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+This product includes third-party software and data under the following licences.
+
+- OpenAI Whisper weights (MIT licence). The Whisper tiny encoder is used through ONNX export.
+- ONNX Runtime, Microsoft (MIT licence).
+- Inter typeface (SIL Open Font License 1.1).
+- Noto Sans Tamil typeface (SIL Open Font License 1.1).
+- SQLCipher for Android, Zetetic LLC (Zetetic community licence, BSD-style).
+- AndroidX and Jetpack libraries, Google (Apache License 2.0).
+- Kotlin and kotlinx libraries, JetBrains (Apache License 2.0).
+- Dagger and Hilt, Google (Apache License 2.0).
+- ZXing, ZXing authors (Apache License 2.0). Planned for the P2 QR transfer; not yet included.
+- Mel filter bank values derived from librosa (ISC licence).

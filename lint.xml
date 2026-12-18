@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lint policy (source of truth 26.2). Only justified ignores belong here. -->
+<lint>
+    <!-- Voice data is excluded from backup through data_extraction_rules.xml; fullBackupContent=false covers API 30 and below. -->
+    <issue id="DataExtractionRules" severity="error" />
+    <issue id="AllowBackup" severity="error" />
+</lint>

@@ -31,3 +31,41 @@ Every change to, or deviation from, `PURIYUM_SOURCE_OF_TRUTH.md` is recorded her
 - Decision: the `@Serializable` route types from §5.1 live in `:core:ui`. Each feature module exposes a `NavGraphBuilder` extension, and navigation that crosses features goes through callbacks wired in `:app`.
 - Reason: feature modules must not depend on each other (§9.2), but they share route types.
 - Alternatives: routes in `:app`, which would need features to depend on `:app` (forbidden).
+
+## D-006 Compose BOM 2026.09.00 instead of the newest BOM (2026-12-18)
+
+- Decision: the version catalog pins `androidx.compose:compose-bom` to 2026.09.00 (Compose 1.12.1), not 2026.12.00 or 2026.11.01 (Compose 1.13.x).
+- Reason: Compose 1.13.0 and 1.13.1 declare `minCompileSdk` 37 with minor version 1 (`checkGenericDebugAarMetadata` demands compileSdk 37.1). The installed SDK is `platforms;android-37.0`, and AGP 9.5.3 supports API 37. Compose 1.12.1 needs only 37.0. compileSdk and targetSdk are 37.
+- Alternatives: install `platforms;android-37.1` on every machine and in CI. Rejected for the prototype because it changes the environment; revisit when the SDK is updated.
+
+## D-007 Kotlin 2.4.21 instead of 2.5.0 (2026-12-18)
+
+- Decision: Kotlin is 2.4.21 (KSP 2.3.16, Hilt 2.61, AGP 9.5.3, Gradle 9.9.4).
+- Reason: with Kotlin 2.5.0, `hiltJavaCompile` fails with "Provided Metadata instance has version 2.5.0, while maximum supported version is 2.4.0" because Hilt 2.61 bundles a kotlin-metadata-jvm that reads up to 2.4.0. One attempt at 2.4.21 built cleanly, so the limit is the Hilt compiler, not AGP or KSP. AGP 9.5.3 itself needed no step down; AGP 9 built-in Kotlin works with the Hilt and KSP plugins.
+- Alternatives: force a newer `kotlin-metadata-jvm` onto the Hilt annotation processor classpath. More fragile than waiting for a Hilt release.
+
+## D-008 detekt 1.23.8 with syntax-only rules for type-resolution checks (2026-12-18)
+
+- Decision: detekt stays on 1.23.8, the newest stable (2.0 is alpha only). The checks that need type resolution (`UnsafeCallOnNullableType`, `GlobalCoroutineUsage`, `ForbiddenMethodCall`) do not run in plain `detekt`, so equivalents are used: custom rules `NoNonNullAssertion` and `NoRunBlocking` in `:tools:detekt-rules`, and `ForbiddenImport` for `kotlinx.coroutines.GlobalScope`.
+- `GlobalScope` is caught by its import only; a fully qualified use is not reported. `ForbiddenImport` now forbids `java.net.*` as a whole (source of truth 22.1); a FileProvider helper that needs `java.net.URI` must use a targeted `@Suppress` with a reason.
+- INV-10 (no hard-coded `Text("...")` in feature modules) is a custom detekt rule, `NoHardcodedComposeText`, in the same module, with unit tests. It also flags literals passed as `text =`, `contentDescription =` and `label =` on any call, and literals with escapes; other parameter names are out of scope (see the rule KDoc). It worked on the first attempt, so the Gradle regex fallback was not needed.
+- Reason: type resolution with Kotlin 2.4 and AGP 9 is unproven for detekt 1.23.8, and a scratch run showed `!!` was not reported without it.
+- Alternatives: detekt 2.0 alpha (not stable).
+
+## D-009 Note: wrapper download fails inside the JVM in this environment (2026-12-18)
+
+- Decision: the Gradle 9.9.4 distribution was installed into `~/.gradle/wrapper/dists` by hand from the verified zip (SHA-256 `b2e94884...f9b`, pinned in `gradle-wrapper.properties`). The committed wrapper is standard.
+- Reason: `./gradlew` timed out downloading from the GitHub release redirect when run by the JVM here, while `curl` worked. A normal machine or CI downloads it as usual.
+- Alternatives: none needed.
+
+## D-010 MFCC follows python_speech_features conventions (2026-12-18)
+
+- Decision: the Kotlin MFCC matches the `python_speech_features` reference used for the golden data (§25.2 item 2), whose details differ from the wording of §12.1: natural log with a machine-epsilon floor instead of `log(max(e, 1e-10))`, symmetric Hamming window (`numpy.hamming`), power spectrum scaled by 1/NFFT, c0 replaced with the natural log of the frame energy as that library defines it, and CMVN with the population standard deviation.
+- Reason: §25.2 requires matching the reference within 1e-3, and the reference is the stronger, checkable contract. The differences do not change the recognition design: every feature is standardised per utterance and compared with DTW.
+- Alternatives: write a custom NumPy reference that follows §12.1 literally. That loses the benefit of a well-known third-party reference.
+
+## D-011 The fp32 encoder is not packaged in the generic APK (2026-12-18)
+
+- Decision: only the int8 Whisper tiny encoder is committed and packaged (`app/src/main/assets/models/`). The fp32 encoder is fetched into `models_cache/` with `scripts/fetch_models.sh --with-fp32`, for evaluation and the P2 `snapdragon` flavor. In the generic flavor the NNAPI candidate (which §17 runs with the fp32 model) is skipped, so the generic build runs the encoder on XNNPACK or CPU and the UI says "on this phone".
+- Reason: §24 sets a 45 MB APK budget for the generic build; the fp32 model alone is about 33 MB on top of the int8 model and the ONNX Runtime native libraries.
+- Alternatives: NNAPI with the int8 model (quality and op support vary by vendor and are unmeasured), or exceeding the APK budget.

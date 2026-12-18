@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      # Skipped when the models are committed under app/src/main/assets/models.
+      - name: Fetch models
+        run: |
+          if [ ! -f app/src/main/assets/models/whisper_tiny_encoder_fp32.onnx ]; then
+            ./scripts/fetch_models.sh --ci
+          fi
+
+      # check covers spotless, detekt, lint, unit tests, verify tasks, Kover verification and the build-logic tests.
+      - name: Check, coverage report and assemble
+        run: ./gradlew check koverXmlReport assembleGenericDebug --stacktrace
+
+      - name: Upload APK
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: app-generic-debug
+          path: app/build/outputs/apk/generic/debug/*.apk
+          if-no-files-found: warn
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports
+          path: |
+            **/build/reports/**
+            **/build/test-results/**
+          if-no-files-found: ignore

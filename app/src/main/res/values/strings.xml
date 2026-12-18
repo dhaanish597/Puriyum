@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Puriyum</string>
+    <string name="route_welcome">Welcome</string>
+    <string name="route_consent">Consent</string>
+    <string name="route_choose_phrases">Choose phrases</string>
+    <string name="route_record">Record</string>
+    <string name="route_learning">Learning</string>
+    <string name="route_quick_test">Quick test</string>
+    <string name="route_import_model">Import model</string>
+    <string name="route_speak">Speak</string>
+    <string name="route_did_you_mean">Did you mean</string>
+    <string name="route_medicine_check">Medicine check</string>
+    <string name="route_not_sure">Not sure</string>
+    <string name="route_conversation">Conversation</string>
+    <string name="route_board">Phrase board</string>
+    <string name="route_history">History</string>
+    <string name="route_privacy">Privacy</string>
+    <string name="route_caregiver_pin">Caregiver PIN</string>
+    <string name="route_caregiver">Caregiver</string>
+    <string name="route_teach_phrase">Teach a phrase</string>
+    <string name="route_on_device_ai">On-device AI</string>
+</resources>
