@@ -69,3 +69,18 @@ Every change to, or deviation from, `PURIYUM_SOURCE_OF_TRUTH.md` is recorded her
 - Decision: only the int8 Whisper tiny encoder is committed and packaged (`app/src/main/assets/models/`). The fp32 encoder is fetched into `models_cache/` with `scripts/fetch_models.sh --with-fp32`, for evaluation and the P2 `snapdragon` flavor. In the generic flavor the NNAPI candidate (which §17 runs with the fp32 model) is skipped, so the generic build runs the encoder on XNNPACK or CPU and the UI says "on this phone".
 - Reason: §24 sets a 45 MB APK budget for the generic build; the fp32 model alone is about 33 MB on top of the int8 model and the ONNX Runtime native libraries.
 - Alternatives: NNAPI with the int8 model (quality and op support vary by vendor and are unmeasured), or exceeding the APK budget.
+
+## D-012 DTW band follows the diagonal for unequal lengths (2026-12-18)
+
+- Decision: the Sakoe-Chiba band of §13.1 (radius r = max(8, ceil(0.25 x max(n, m)))) is centred on the straight line from the first cell to the last cell, so cell (i, j) is allowed when |j - i x (m - 1) / (n - 1)| <= r. For equal lengths this is exactly the literal |i - j| <= r.
+- Reason: with the literal rule, the end cell (n - 1, m - 1) is unreachable whenever the lengths differ by more than r (for example 100 versus 50 frames), so DTW would return infinity for a slow and a fast take of the same phrase. Dysarthric speech varies a lot in speed, so this case is common.
+- Edge case: when the centre line climbs more than 2r + 1 columns per row (a very short sequence against a long one), a row's first column is lowered to one column after the previous row's last column so the band stays connected; if the end cell is still outside the band (one frame against a longer sequence) the distance is infinity.
+- Alternatives: the literal rule with a widened radius, which changes the cost budget the source of truth set.
+
+## D-013 Design system details: fonts, Robolectric SDK, haptics (2026-12-18)
+
+- Fonts: google/fonts publishes Inter and Noto Sans Tamil only as variable TTFs, so the app bundles the variable fonts and selects weights with `FontVariation.weight` (API 26+). Compose cannot fall back between two bundled families per glyph, so `PuriyumText` and `BilingualText` choose Noto Sans Tamil when a string contains Tamil characters and Inter otherwise. Feature screens use those components instead of raw `Text`. OFL texts are in `core/designsystem/src/main/assets/licences/`.
+- Robolectric: Robolectric 4.18.1 does not run SDK 37 on Java 17, so every module with Robolectric tests pins `sdk=35` in `src/test/resources/robolectric.properties`. Production code still compiles and targets API 37.
+- Haptics: the dwell-to-select tick uses `HapticFeedbackType.LongPress`, the documented fallback in §6.5, because a softer tick type is not available in the pinned Compose version.
+- File naming: four component files that hold a small family of related composables (`Buttons.kt`, `StatTile.kt`, `StageRow.kt`, `CategoryChips.kt`) suppress detekt `MatchingDeclarationName` at file level.
+- Alternatives: static font instances generated locally (adds a tool step), Robolectric snapshot builds (not stable).
