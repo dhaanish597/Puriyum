@@ -17,3 +17,16 @@ Not yet written. It is written at the end of the build.
 - espeak-ng from Homebrew, with a Tamil voice (`ta`).
 - Gradle wrapper: added in M1.
 - No device connected (`adb devices` empty), so no install or emulator runs.
+
+### M1 Skeleton (2026-12-18, commits 9c44504, a5ff625, e24ffb3)
+
+- Built: Gradle 9.9.4, AGP 9.5.3, Kotlin 2.4.21 (D-007), Compose BOM 2026.09.00 (D-006), Hilt, KSP, Room, SQLCipher, ONNX Runtime in the catalog; convention plugins; all 14 modules plus `:tools:detekt-rules`; Hilt app with type-safe routes and placeholder screens; `verifyNoNetworkPermissions`, `verifyExportedComponents`, `verifyModuleDependencies` wired into `check` and `assemble`; detekt with custom rules (D-008); Spotless/ktlint; Lint as errors; Kover; CI workflow (not yet run, no remote); LICENSE and NOTICE.
+- Scripts: prototype unpacked to `docs/prototype/` (28 boards); Whisper tiny encoder verified (`input_features` [1,80,3000] to `last_hidden_state` [1,1500,384]); int8 model committed, fp32 kept out of the APK (D-011); mel filters exported; golden data generated.
+- Gate: `./gradlew clean check assembleGenericDebug assembleGenericRelease` green on the skeleton (19 tests), run by the implementer and re-checked by the reviewer for spotless, detekt and the verify tasks.
+- Review: two Important findings fixed (`java.net.*` forbidden as a whole; exported profileinstaller receiver removed and a new exported-components check).
+
+### M2 DSP core (2026-12-19, commit fd5e835)
+
+- Built: FFT (radix-2 and Bluestein), MFCC, Whisper log-mel with the partial-frame optimisation, energy trimmer, normaliser, take quality checks, DTW with a diagonal band (D-012), WAV IO, half-float codec, resampler, augmentations.
+- Tests: 86 in `:core:dsp`, including `FftTest`, `MfccTest`, `WhisperLogMelTest`, `DtwTest`, `TrimmerTest` (§25.2 items 1 to 5). Line coverage 99.8% (Kover gate 80%).
+- Measured on the build Mac (Apple silicon, JVM): max abs error vs golden 1.2e-7 for MFCC and Whisper log-mel; log-mel for 3 s of audio about 34 ms with the partial-frame path, 143 ms for the full 3,000 frames. Phone timings: not yet measured.
