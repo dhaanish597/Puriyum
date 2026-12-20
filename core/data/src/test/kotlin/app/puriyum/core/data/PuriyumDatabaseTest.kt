@@ -211,6 +211,37 @@ class PuriyumDatabaseTest {
         }
 
     @Test
+    fun voiceModelInsertNewVersionWithQualityStampsAssignedVersionAtomically() =
+        runTest {
+            val repo = RoomVoiceModelRepository(db, clock)
+            val qualityRepo = RoomPhraseQualityRepository(db)
+            val input =
+                listOf(
+                    PhraseQuality(PhraseId("needs.water"), 0, PhraseQualityStatus.GOOD, null),
+                    PhraseQuality(
+                        PhraseId("health.bp_tablet"),
+                        0,
+                        PhraseQualityStatus.WEAK,
+                        WeakReason.TooFewTakes,
+                    ),
+                )
+
+            val version = repo.insertNewVersionWithQuality(sampleModel("enc-q"), input)
+
+            assertThat(version).isEqualTo(1)
+            assertThat(repo.getActive()?.version).isEqualTo(version)
+            assertThat(qualityRepo.observeAll().first()).containsExactly(
+                PhraseQuality(PhraseId("needs.water"), version, PhraseQualityStatus.GOOD, null),
+                PhraseQuality(
+                    PhraseId("health.bp_tablet"),
+                    version,
+                    PhraseQualityStatus.WEAK,
+                    WeakReason.TooFewTakes,
+                ),
+            )
+        }
+
+    @Test
     fun phraseQualityRepositoryReplacesAllAndRoundTripsConfusedWith() =
         runTest {
             val qualityRepo = RoomPhraseQualityRepository(db)

@@ -41,7 +41,7 @@ private const val TOO_FEW_TAKES = "TOO_FEW_TAKES"
 private const val LOW_MARGIN = "LOW_MARGIN"
 private const val OFTEN_REPEATED = "OFTEN_REPEATED"
 
-private fun PhraseQuality.toEntity(): PhraseQualityEntity {
+internal fun PhraseQuality.toEntity(): PhraseQualityEntity {
     val (code, detail) =
         when (val r = reason) {
             is WeakReason.ConfusedWith -> CONFUSED_WITH to r.other.value

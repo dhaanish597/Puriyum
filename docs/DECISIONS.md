@@ -102,3 +102,9 @@ Every change to, or deviation from, `PURIYUM_SOURCE_OF_TRUTH.md` is recorded her
 - Decision: `SelectionOrigin` lives in `:core:model` as a `public interface` implemented by `ClickEvent` in `:core:ui`, because `:core:recognition` is pure JVM and cannot depend on `:core:ui`. `HeadAugmenter` applies frame-subset re-pooling, then within-class mixup, then Gaussian noise and L2 re-normalisation.
 - Reason: keeping `:core:recognition` Android-free (§9.2) requires sharing the marker interface through `:core:model`. Applying mixup before noise + L2 re-normalisation guarantees unit-norm outputs and consistent noise scale.
 - Alternatives: move `SelectionOrigin` to `:core:ui` (would violate `:core:recognition` dependency rules) or add a separate marker module (unnecessary complexity).
+
+## D-017 `TrainingProgress` uses counts instead of a message string (2026-12-20)
+
+- Decision: `TrainingProgress` carries `(stage, fraction, completedItems, totalItems)` instead of the `(stage, fraction, message)` signature sketched in §14.1.
+- Reason: INV-10 requires all user-visible text to come from Android string resources (`values/` and `values-ta/`), so `:core:data` emits structured counts and the UI renders localized messages.
+- Alternatives: return English strings from `:core:data` (violates INV-10 and breaks Tamil UI).

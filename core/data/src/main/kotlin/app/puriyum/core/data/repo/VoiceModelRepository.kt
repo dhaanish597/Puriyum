@@ -4,6 +4,7 @@ import androidx.room.withTransaction
 import app.puriyum.core.data.codec.FloatCodec
 import app.puriyum.core.data.db.PuriyumDatabase
 import app.puriyum.core.data.db.VoiceModelEntity
+import app.puriyum.core.model.PhraseQuality
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import javax.inject.Inject
@@ -52,6 +53,16 @@ public interface VoiceModelRepository {
      */
     public suspend fun insertNewVersion(model: NewVoiceModel): Int
 
+    /**
+     * Inserts [model] as the next version, marks it active, keeps only the newest [KEEP_VERSIONS] versions,
+     * and replaces all stored phrase quality rows with [quality] stamped with the assigned version, all in
+     * one transaction. Returns the new version.
+     */
+    public suspend fun insertNewVersionWithQuality(
+        model: NewVoiceModel,
+        quality: List<PhraseQuality>,
+    ): Int
+
     /** The active model, or null before the first training. */
     public fun observeActive(): Flow<VoiceModelRecord?>
 
@@ -77,24 +88,40 @@ internal class RoomVoiceModelRepository
 
         override suspend fun insertNewVersion(model: NewVoiceModel): Int =
             db.withTransaction {
-                val version = dao.maxVersion() + 1
-                dao.deactivateAll()
-                dao.insert(
-                    VoiceModelEntity(
-                        version = version,
-                        createdAt = time.nowMillis(),
-                        encoderId = model.encoderId,
-                        phraseOrder = FloatCodec.encodePhraseOrder(model.phraseOrder),
-                        headWeights = FloatCodec.encodeFloat32(model.headWeights),
-                        headBias = FloatCodec.encodeFloat32(model.headBias),
-                        calibration = model.calibration,
-                        metrics = model.metrics,
-                        active = true,
-                    ),
-                )
-                dao.keepLatest(VoiceModelRepository.KEEP_VERSIONS)
+                insertModelInTransaction(model)
+            }
+
+        override suspend fun insertNewVersionWithQuality(
+            model: NewVoiceModel,
+            quality: List<PhraseQuality>,
+        ): Int =
+            db.withTransaction {
+                val version = insertModelInTransaction(model)
+                val qualityDao = db.phraseQualityDao()
+                qualityDao.deleteAll()
+                qualityDao.insertAll(quality.map { it.copy(modelVersion = version).toEntity() })
                 version
             }
+
+        private suspend fun insertModelInTransaction(model: NewVoiceModel): Int {
+            val version = dao.maxVersion() + 1
+            dao.deactivateAll()
+            dao.insert(
+                VoiceModelEntity(
+                    version = version,
+                    createdAt = time.nowMillis(),
+                    encoderId = model.encoderId,
+                    phraseOrder = FloatCodec.encodePhraseOrder(model.phraseOrder),
+                    headWeights = FloatCodec.encodeFloat32(model.headWeights),
+                    headBias = FloatCodec.encodeFloat32(model.headBias),
+                    calibration = model.calibration,
+                    metrics = model.metrics,
+                    active = true,
+                ),
+            )
+            dao.keepLatest(VoiceModelRepository.KEEP_VERSIONS)
+            return version
+        }
 
         override fun observeActive(): Flow<VoiceModelRecord?> = dao.observeActive().map { it?.toRecord() }
 
