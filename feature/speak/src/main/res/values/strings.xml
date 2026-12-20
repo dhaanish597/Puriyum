@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared speak navigation & tags -->
+    <string name="speak_back_cd">Back</string>
+    <string name="speak_close_cd">Close</string>
+    <string name="speak_nav_speak">Speak</string>
+    <string name="speak_nav_phrases">Phrases</string>
+    <string name="speak_nav_history">History</string>
+    <string name="speak_nav_privacy">Privacy</string>
+    <string name="speak_tag_medicine">MEDICINE</string>
+    <string name="speak_tag_phrase">PHRASE</string>
+    <string name="speak_tag_confirm">CONFIRM</string>
+    <string name="speak_waveform_cd">Live voice level</string>
+    <string name="speak_caregiver_cd">Therapist and family</string>
+
+    <!-- 06 Speak (home) -->
+    <string name="speak_hello">Hello</string>
+    <string name="speak_hello_name">Hello, %1$s</string>
+    <string name="speak_offline_ready">Offline ready</string>
+    <string name="speak_phrases_learned">%1$d phrases learned</string>
+    <string name="speak_tts_missing_banner">Tamil voice not installed. Puriyum will speak English until you install it.</string>
+    <string name="speak_tts_install">Install Tamil voice</string>
+    <string name="speak_tap_to_speak">Tap to speak</string>
+    <string name="speak_tap_to_speak_en_sub">Tap to speak</string>
+    <string name="speak_listening">Listening…</string>
+    <string name="speak_listening_en_sub">Listening…</string>
+    <string name="speak_im_done">I\'m done</string>
+    <string name="speak_im_done_en_sub">I\'m done</string>
+    <string name="speak_mic_start_cd">Start listening</string>
+    <string name="speak_mic_stop_cd">Stop listening</string>
+    <string name="speak_helper">Tap and speak your way. Puriyum shows what it heard before it says anything.</string>
+    <string name="speak_checking">Checking…</string>
+    <string name="speak_too_short">I didn\'t hear anything. Hold the phone closer.</string>
+    <string name="speak_no_model">Your voice model is not ready yet. Use the phrase board or finish setup.</string>
+    <string name="speak_mic_unavailable">Microphone is busy right now. Try again in a moment.</string>
+    <string name="speak_mic_interrupted">Recording stopped. Tap the mic to try again.</string>
+    <string name="speak_perm_title">Microphone access needed</string>
+    <string name="speak_perm_body">Puriyum needs the microphone to hear you. Everything stays on this phone.</string>
+    <string name="speak_open_settings">Open settings</string>
+    <string name="speak_grant_permission">Allow microphone</string>
+    <string name="speak_said_often">Said often</string>
+    <string name="speak_all_phrases">All phrases</string>
+    <string name="speak_all_phrases_en_sub">All phrases</string>
+
+    <!-- HeardYou bottom sheet -->
+    <string name="speak_heard_you_title">I heard</string>
+    <string name="speak_heard_you_title_en_sub">I heard</string>
+    <string name="speak_say_it">Say it</string>
+    <string name="speak_say_it_en_sub">Say it</string>
+    <string name="speak_not_this_one">Not this one</string>
+
+    <!-- 07 Did you mean? -->
+    <string name="speak_dym_title">Did you mean this?</string>
+    <string name="speak_dym_title_en_sub">Did you mean this?</string>
+    <string name="speak_dym_sub">Tap the right one.</string>
+    <string name="speak_dym_strong">Strong match</string>
+    <string name="speak_dym_possible">Possible</string>
+    <string name="speak_dym_unlikely">Unlikely</string>
+    <string name="speak_dym_note">Puriyum only speaks after you choose. It never guesses out loud.</string>
+    <string name="speak_dym_none">None of these</string>
+    <string name="speak_dym_empty">No close matches were found. Nothing was said out loud.</string>
+
+    <!-- 08 Medicine check -->
+    <string name="speak_med_header">SAFETY CHECK</string>
+    <string name="speak_med_title">This is about medicine. Please confirm.</string>
+    <string name="speak_med_title_en_sub">This is about medicine. Please confirm.</string>
+    <string name="speak_med_will_say">Puriyum will say</string>
+    <string name="speak_med_calm_note">Clear voice, at a calm speed</string>
+    <string name="speak_med_warning">Medicine, pain and emergency phrases always wait for your tap. A wrong word here could hurt you.</string>
+    <string name="speak_med_yes">Yes, say it</string>
+    <string name="speak_med_no">No, go back</string>
+
+    <!-- 09 Conversation -->
+    <string name="speak_conv_title">Conversation</string>
+    <string name="speak_conv_sub">Both voices handled on this phone</string>
+    <string name="speak_conv_for_person">FOR THE PERSON IN FRONT OF YOU</string>
+    <string name="speak_conv_show_them">Show them</string>
+    <string name="speak_conv_back_to_chat">Back to chat</string>
+    <string name="speak_conv_rotate_cd">Rotate text 180 degrees</string>
+    <string name="speak_conv_you_confirmed">Spoken aloud · you confirmed</string>
+    <string name="speak_conv_them_caption">Them · live caption</string>
+    <string name="speak_conv_listening_them">Listening to them, offline</string>
+    <string name="speak_conv_caption_missing">Live captions need the phone\'s offline Tamil speech pack.</string>
+    <string name="speak_conv_caption_unavailable">Live captions are not available on this phone. Quick replies still work.</string>
+    <string name="speak_conv_caption_how_to">How to turn on</string>
+    <string name="speak_conv_caption_help">Open Settings, then System, Languages, and On-device speech recognition to download Tamil.</string>
+    <string name="speak_conv_quick_reply_title">Quick reply</string>
+    <string name="speak_conv_quick_yes_ta">ஆமாம்</string>
+    <string name="speak_conv_quick_yes_en">Yes</string>
+    <string name="speak_conv_quick_no_ta">இல்லை</string>
+    <string name="speak_conv_quick_no_en">No</string>
+    <string name="speak_conv_quick_wait_ta">இருங்க</string>
+    <string name="speak_conv_quick_wait_en">Please wait</string>
+    <string name="speak_conv_quick_thanks_ta">நன்றி</string>
+    <string name="speak_conv_quick_thanks_en">Thank you</string>
+    <string name="speak_conv_speak_again">Speak again</string>
+    <string name="speak_conv_speak_again_en_sub">Speak again</string>
+
+    <!-- 10 Not sure, no guessing -->
+    <string name="speak_ns_banner">Nothing was said out loud</string>
+    <string name="speak_ns_title">Not clear. Try once more?</string>
+    <string name="speak_ns_title_en_sub">Not clear. Try once more?</string>
+    <string name="speak_ns_body">I didn\'t catch that clearly, so I stayed quiet. Puriyum never guesses out loud.</string>
+    <string name="speak_ns_again_title">Say it again</string>
+    <string name="speak_ns_again_sub">Slowly is fine</string>
+    <string name="speak_ns_board_title">Tap the board</string>
+    <string name="speak_ns_board_sub">Pick a phrase instead</string>
+    <string name="speak_ns_teach_title">New phrase</string>
+    <string name="speak_ns_teach_sub">Teach this one later</string>
+    <string name="speak_ns_teach_saved">Saved to teach later.</string>
+    <string name="speak_ns_teach_unavailable">Could not save this recording to teach later.</string>
+
+    <!-- 11 Quick phrase board -->
+    <string name="speak_board_title">Phrase board</string>
+    <string name="speak_board_title_en_sub">Phrase board</string>
+    <string name="speak_board_sub">Tired today? Tap and Puriyum says it.</string>
+    <string name="speak_board_status_idle">Tap any phrase to say it</string>
+    <string name="speak_board_status_saying">Saying: %1$s</string>
+    <string name="speak_board_status_confirm">Confirm first: %1$s</string>
+    <string name="speak_board_status_error">Could not play audio. Check volume and voice settings.</string>
+    <string name="speak_board_all">All</string>
+    <string name="speak_board_empty">No phrases in this category yet.</string>
+</resources>

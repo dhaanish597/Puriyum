@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared speak navigation & tags -->
+    <string name="speak_back_cd">பின்செல்</string>
+    <string name="speak_close_cd">மூடு</string>
+    <string name="speak_nav_speak">பேசு</string>
+    <string name="speak_nav_phrases">சொற்றொடர்</string>
+    <string name="speak_nav_history">வரலாறு</string>
+    <string name="speak_nav_privacy">தனியுரிமை</string>
+    <string name="speak_tag_medicine">மருந்து</string>
+    <string name="speak_tag_phrase">வாக்கியம்</string>
+    <string name="speak_tag_confirm">உறுதி</string>
+    <string name="speak_waveform_cd">நேரடி குரல் அளவு</string>
+    <string name="speak_caregiver_cd">தெரபிஸ்ட் மற்றும் குடும்பம்</string>
+
+    <!-- 06 Speak (home) -->
+    <string name="speak_hello">வணக்கம்</string>
+    <string name="speak_hello_name">வணக்கம், %1$s</string>
+    <string name="speak_offline_ready">ஆஃப்லைனில் தயார்</string>
+    <string name="speak_phrases_learned">%1$d வாக்கியங்கள் கற்றது</string>
+    <string name="speak_tts_missing_banner">தமிழ் குரல் நிறுவப்படவில்லை. நிறுவும் வரை Puriyum ஆங்கிலத்தில் பேசும்.</string>
+    <string name="speak_tts_install">தமிழ் குரலை நிறுவு</string>
+    <string name="speak_tap_to_speak">பேசுங்கள்</string>
+    <string name="speak_tap_to_speak_en_sub">Tap to speak</string>
+    <string name="speak_listening">கேட்கிறது…</string>
+    <string name="speak_listening_en_sub">Listening…</string>
+    <string name="speak_im_done">முடிந்தது</string>
+    <string name="speak_im_done_en_sub">I\'m done</string>
+    <string name="speak_mic_start_cd">கேட்கத் தொடங்கு</string>
+    <string name="speak_mic_stop_cd">கேட்பதை நிறுத்து</string>
+    <string name="speak_helper">தட்டி உங்கள் பாணியில் பேசுங்கள். பேசும் முன் Puriyum கேட்டதை காட்டும்.</string>
+    <string name="speak_checking">சரிபார்க்கிறது…</string>
+    <string name="speak_too_short">எதுவும் கேட்கவில்லை. போனை அருகில் பிடியுங்கள்.</string>
+    <string name="speak_no_model">உங்கள் குரல் மாதிரி இன்னும் தயாராகவில்லை. பலகையை பயன்படுத்தவும் அல்லது அமைப்பை முடிக்கவும்.</string>
+    <string name="speak_mic_unavailable">மைக்ரோஃபோன் இப்போது பயன்பாட்டில் உள்ளது. சற்று நேரம் கழித்து முயலுங்கள்.</string>
+    <string name="speak_mic_interrupted">பதிவு நின்றது. மீண்டும் முயல தட்டுங்கள்.</string>
+    <string name="speak_perm_title">மைக்ரோஃபோன் அனுமதி தேவை</string>
+    <string name="speak_perm_body">உங்கள் குரலை கேட்க மைக்ரோஃபோன் அனுமதி தேவை. எல்லாம் இந்த போனிலேயே இருக்கும்.</string>
+    <string name="speak_open_settings">அமைப்புகளைத் திற</string>
+    <string name="speak_grant_permission">மைக்ரோஃபோன் அனுமதி</string>
+    <string name="speak_said_often">அடிக்கடி சொல்வது</string>
+    <string name="speak_all_phrases">எல்லாம்</string>
+    <string name="speak_all_phrases_en_sub">All phrases</string>
+
+    <!-- HeardYou bottom sheet -->
+    <string name="speak_heard_you_title">நான் கேட்டது</string>
+    <string name="speak_heard_you_title_en_sub">I heard</string>
+    <string name="speak_say_it">சொல்லு</string>
+    <string name="speak_say_it_en_sub">Say it</string>
+    <string name="speak_not_this_one">இது இல்லை</string>
+
+    <!-- 07 Did you mean? -->
+    <string name="speak_dym_title">இதுவா சொன்னீங்க?</string>
+    <string name="speak_dym_title_en_sub">Did you mean this?</string>
+    <string name="speak_dym_sub">சரியானதை தட்டுங்கள்.</string>
+    <string name="speak_dym_strong">வலுவான பொருத்தம்</string>
+    <string name="speak_dym_possible">இருக்கலாம்</string>
+    <string name="speak_dym_unlikely">குறைவான வாய்ப்பு</string>
+    <string name="speak_dym_note">நீங்கள் தேர்ந்தெடுத்த பின்னரே Puriyum பேசும். யூகித்து பேசாது.</string>
+    <string name="speak_dym_none">இவற்றில் எதுவும் இல்லை</string>
+    <string name="speak_dym_empty">நெருக்கமான பொருத்தம் கிடைக்கவில்லை. எதுவும் சத்தமாக சொல்லப்படவில்லை.</string>
+
+    <!-- 08 Medicine check -->
+    <string name="speak_med_header">பாதுகாப்பு சோதனை</string>
+    <string name="speak_med_title">மருந்து பற்றியது. உறுதி செய்யுங்கள்.</string>
+    <string name="speak_med_title_en_sub">This is about medicine. Please confirm.</string>
+    <string name="speak_med_will_say">Puriyum சொல்லப்போவது</string>
+    <string name="speak_med_calm_note">தெளிவான குரலில், அமைதியான வேகத்தில்</string>
+    <string name="speak_med_warning">மருந்து, வலி, அவசர வாக்கியங்கள் உங்கள் தட்டலுக்குப் பிறகே பேசப்படும். தவறான வார்த்தை ஆபத்தானது.</string>
+    <string name="speak_med_yes">ஆமாம், சொல்லு</string>
+    <string name="speak_med_no">இல்லை</string>
+
+    <!-- 09 Conversation -->
+    <string name="speak_conv_title">உரையாடல்</string>
+    <string name="speak_conv_sub">இரண்டு குரல்களும் இந்த போனிலேயே</string>
+    <string name="speak_conv_for_person">உங்கள் முன் இருப்பவருக்காக</string>
+    <string name="speak_conv_show_them">காட்டுங்கள்</string>
+    <string name="speak_conv_back_to_chat">திரும்பு</string>
+    <string name="speak_conv_rotate_cd">உரையை 180 டிகிரி சுழற்று</string>
+    <string name="speak_conv_you_confirmed">சத்தமாக சொல்லப்பட்டது · உறுதி செய்தீர்கள்</string>
+    <string name="speak_conv_them_caption">அவர்கள் · நேரடி எழுத்து</string>
+    <string name="speak_conv_listening_them">அவர்களை கேட்கிறது, ஆஃப்லைன்</string>
+    <string name="speak_conv_caption_missing">நேரடி எழுத்திற்கு போனின் ஆஃப்லைன் தமிழ் பேச்சு தொகுப்பு தேவை.</string>
+    <string name="speak_conv_caption_unavailable">இந்த போனில் நேரடி எழுத்து இல்லை. விரைவு பதில்கள் வேலை செய்யும்.</string>
+    <string name="speak_conv_caption_how_to">எப்படி இயக்குவது</string>
+    <string name="speak_conv_caption_help">அமைப்புகள் → சிஸ்டம் → மொழிகள் → சாதன பேச்சு அறிதல் திறந்து தமிழை பதிவிறக்கவும்.</string>
+    <string name="speak_conv_quick_reply_title">விரைவு பதில்</string>
+    <string name="speak_conv_quick_yes_ta">ஆமாம்</string>
+    <string name="speak_conv_quick_yes_en">Yes</string>
+    <string name="speak_conv_quick_no_ta">இல்லை</string>
+    <string name="speak_conv_quick_no_en">No</string>
+    <string name="speak_conv_quick_wait_ta">இருங்க</string>
+    <string name="speak_conv_quick_wait_en">Please wait</string>
+    <string name="speak_conv_quick_thanks_ta">நன்றி</string>
+    <string name="speak_conv_quick_thanks_en">Thank you</string>
+    <string name="speak_conv_speak_again">பேசுங்கள்</string>
+    <string name="speak_conv_speak_again_en_sub">Speak again</string>
+
+    <!-- 10 Not sure, no guessing -->
+    <string name="speak_ns_banner">எதுவும் சத்தமாக சொல்லப்படவில்லை</string>
+    <string name="speak_ns_title">சரியா புரியலை. இன்னொரு முறை?</string>
+    <string name="speak_ns_title_en_sub">Not clear. Try once more?</string>
+    <string name="speak_ns_body">தெளிவாக கேட்கவில்லை, அதனால் அமைதியாக இருந்தேன். Puriyum யூகித்து பேசாது.</string>
+    <string name="speak_ns_again_title">மீண்டும் சொல்லுங்கள்</string>
+    <string name="speak_ns_again_sub">மெதுவாக சொல்லலாம்</string>
+    <string name="speak_ns_board_title">தொட்டு சொல்லுங்கள்</string>
+    <string name="speak_ns_board_sub">பலகையிலிருந்து தேர்ந்தெடுக்கவும்</string>
+    <string name="speak_ns_teach_title">புதிய வார்த்தை</string>
+    <string name="speak_ns_teach_sub">பின்னர் கற்றுக்கொடுக்கலாம்</string>
+    <string name="speak_ns_teach_saved">பின்னர் கற்றுக்கொடுக்க சேமிக்கப்பட்டது.</string>
+    <string name="speak_ns_teach_unavailable">இந்த பதிவை சேமிக்க முடியவில்லை.</string>
+
+    <!-- 11 Quick phrase board -->
+    <string name="speak_board_title">வார்த்தை பலகை</string>
+    <string name="speak_board_title_en_sub">Phrase board</string>
+    <string name="speak_board_sub">சோர்வாக உள்ளதா? தட்டுங்கள், Puriyum சொல்லும்.</string>
+    <string name="speak_board_status_idle">சொல்ல எந்த வாக்கியத்தையும் தட்டுங்கள்</string>
+    <string name="speak_board_status_saying">சொல்கிறது: %1$s</string>
+    <string name="speak_board_status_confirm">முதலில் உறுதி: %1$s</string>
+    <string name="speak_board_status_error">ஒலியை இயக்க முடியவில்லை. ஒலி அளவை சரிபார்க்கவும்.</string>
+    <string name="speak_board_all">எல்லாம்</string>
+    <string name="speak_board_empty">இந்த பிரிவில் வாக்கியங்கள் இல்லை.</string>
+</resources>
