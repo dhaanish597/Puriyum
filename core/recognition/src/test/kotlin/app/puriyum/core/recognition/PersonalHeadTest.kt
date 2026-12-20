@@ -1,10 +1,8 @@
 package app.puriyum.core.recognition
 
 import com.google.common.truth.Truth.assertThat
-import kotlinx.coroutines.CompletableDeferred
-import kotlinx.coroutines.CoroutineStart
-import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
+import kotlinx.coroutines.job
 import kotlinx.coroutines.runBlocking
 import java.util.concurrent.CancellationException
 import kotlin.test.Test
@@ -58,19 +56,16 @@ class PersonalHeadTest {
             val config = RecognitionConfig(headEarlyStopDelta = -1f)
             val takes = SyntheticEmbeddings.takes(5, 3, 16, seed = 3)
             val seen = ArrayList<Int>()
-            val gate = CompletableDeferred<Unit>()
             val job =
-                async(Dispatchers.Default, start = CoroutineStart.LAZY) {
+                async {
+                    val trainingJob = coroutineContext.job
                     HeadTrainer(config).train(SyntheticEmbeddings.ids(5), takes, seed = 1) { progress ->
                         seen += progress.epoch
-                        if (progress.epoch == 3) gate.complete(Unit)
+                        if (progress.epoch == 3) trainingJob.cancel()
                     }
                 }
-            job.start()
-            gate.await()
-            job.cancel()
             assertFailsWith<CancellationException> { job.await() }
-            assertThat(seen.size).isLessThan(config.headMaxEpochs)
+            assertThat(seen).containsExactly(1, 2, 3).inOrder()
         }
 
     @Test
