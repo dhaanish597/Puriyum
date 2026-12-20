@@ -27,3 +27,7 @@ Machine-drafted Tamil that a native speaker must check before release. Source of
 | route_on_device_ai | On-device AI | சாதனத்திலேயே AI |
 
 These are placeholder screen titles only. `app_name` uses the Tamil wordmark from Appendix A.
+
+## T04 design system (`core/designsystem`, `core/ui`)
+
+No string resources were added. Components take all text as parameters. The only Tamil in these modules is in `@Preview` functions (preview literals such as "தண்ணீர் வேணும்" copied from the prototype, and a few machine-drafted button and dialog labels). They are never shown to users, but a native speaker should still glance at them when the real strings for those screens are reviewed. All seed Tamil text needs native-speaker review before release.
