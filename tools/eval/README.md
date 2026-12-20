@@ -1,17 +1,27 @@
 # `:tools:eval` (pure JVM application)
 
-## Purpose
+Offline evaluation command line over WAV datasets using `:core:dsp` and `:core:recognition`.
 
-Offline evaluation command line over WAV datasets, using the same recognition code as the app.
+## Usage
 
-## Public API
+```bash
+export JAVA_HOME=/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home
+export ANDROID_HOME=$HOME/Library/Android/sdk
 
-Planned (milestone M9). Nothing is implemented in the skeleton.
+./gradlew :tools:eval:run --args="--data datasets/synthetic_ta_espeak --encoder mfcc --takes 2 --out docs/EVALUATION.md"
+./gradlew :tools:eval:run --args="--data datasets/synthetic_ta_espeak --encoder whisper-tiny --takes 2 --out docs/EVALUATION.md --model app/src/main/assets/models/whisper_tiny_encoder_int8.onnx"
+```
 
-## Dependencies
+## Dataset layout
 
-`:core:dsp`, `:core:recognition`. The ONNX Runtime JVM artifact is added with the neural path.
+`datasets/<name>/<speaker>/<phraseId>/<n>.wav` (PCM16 mono; non-16 kHz files are resampled via `:core:dsp`).
+Takes are sorted numerically; the first `--takes` enrol each speaker and calibrate, and the rest are tested.
 
-## Notes
+## Synthetic smoke dataset
 
-Explicit API mode is off because this is an application.
+```bash
+.venv/bin/python scripts/eval/generate_synthetic_dataset.py
+```
+
+Uses `espeak-ng -v ta` on the 37 Tamil seed phrases (3 speeds x 2 pitches, 15 dB SNR noise on 3 of 6 takes).
+This is synthetic typical TTS speech, not dysarthric speech.
