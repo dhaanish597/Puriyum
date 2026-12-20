@@ -26,7 +26,6 @@
     <string name="onboarding_lang_ta">தமிழ்</string>
     <string name="onboarding_lang_en">English</string>
     <string name="onboarding_start_setup">Start setup</string>
-    <string name="onboarding_start_setup_en_sub">Start setup</string>
     <string name="onboarding_have_model">I already have a voice model</string>
 
     <!-- 02 Privacy and consent -->
@@ -53,7 +52,6 @@
     <string name="onboarding_consent_check">I agree to record my voice for my own use. I can stop or delete it at any time.</string>
     <string name="onboarding_consent_check_en_sub">I agree to record my voice for my own use. I can stop or delete it at any time.</string>
     <string name="onboarding_consent_continue">I agree, continue</string>
-    <string name="onboarding_consent_continue_en_sub">Continue</string>
 
     <!-- 03 Choose phrases -->
     <string name="onboarding_choose_title">Phrases you say every day</string>
@@ -87,7 +85,6 @@
     <string name="onboarding_record_say_three_en_sub">Say it your way, 3 times</string>
     <string name="onboarding_record_reassure">No need to say it clearly. Puriyum learns the way you say it.</string>
     <string name="onboarding_take_label">Take %1$d</string>
-    <string name="onboarding_take_done">Saved</string>
     <string name="onboarding_listening">Listening…</string>
     <string name="onboarding_listening_en_sub">Listening…</string>
     <string name="onboarding_mic_start_cd">Start recording</string>
@@ -109,7 +106,6 @@
     <string name="take_too_quiet">A bit quiet. Try once more, closer to the phone.</string>
     <string name="take_clipped">A bit too loud. Hold the phone slightly further back.</string>
     <string name="take_inconsistent">This sounded quite different from Take 1. You can keep it or record again.</string>
-    <string name="onboarding_keep_take">Keep anyway</string>
 
     <!-- 05 Learning on the phone -->
     <string name="onboarding_learning_title">Learning your voice</string>

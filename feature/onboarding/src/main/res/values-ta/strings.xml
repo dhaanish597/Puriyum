@@ -26,7 +26,6 @@
     <string name="onboarding_lang_ta">தமிழ்</string>
     <string name="onboarding_lang_en">English</string>
     <string name="onboarding_start_setup">தொடங்கலாம்</string>
-    <string name="onboarding_start_setup_en_sub">Start setup</string>
     <string name="onboarding_have_model">என்னிடம் ஏற்கனவே குரல் மாதிரி உள்ளது</string>
 
     <!-- 02 Privacy and consent -->
@@ -53,7 +52,6 @@
     <string name="onboarding_consent_check">என் குரலை பதிவு செய்ய ஒப்புக்கொள்கிறேன்.</string>
     <string name="onboarding_consent_check_en_sub">I agree to record my voice for my own use. I can stop or delete it at any time.</string>
     <string name="onboarding_consent_continue">ஒப்புக்கொள்கிறேன்</string>
-    <string name="onboarding_consent_continue_en_sub">Continue</string>
 
     <!-- 03 Choose phrases -->
     <string name="onboarding_choose_title">தினமும் சொல்லும் வார்த்தைகள்</string>
@@ -87,7 +85,6 @@
     <string name="onboarding_record_say_three_en_sub">Say it your way, 3 times</string>
     <string name="onboarding_record_reassure">தெளிவாக சொல்லத் தேவையில்லை. நீங்கள் சொல்லும் விதத்தையே புரியும் கற்றுக்கொள்ளும்.</string>
     <string name="onboarding_take_label">பதிவு %1$d</string>
-    <string name="onboarding_take_done">சேமிக்கப்பட்டது</string>
     <string name="onboarding_listening">கேட்கிறது…</string>
     <string name="onboarding_listening_en_sub">Listening…</string>
     <string name="onboarding_mic_start_cd">பதிவு தொடங்கு</string>
@@ -109,7 +106,6 @@
     <string name="take_too_quiet">குரல் சற்று மெதுவாக உள்ளது. போனை அருகில் பிடித்து மீண்டும் கூறுங்கள்.</string>
     <string name="take_clipped">குரல் சற்று அதிக சத்தமாக உள்ளது. போனை சற்று தள்ளிப் பிடிக்கவும்.</string>
     <string name="take_inconsistent">இது முதல் பதிவிலிருந்து வேறுபட்டு உள்ளது. வைத்திருக்கலாம் அல்லது மீண்டும் பதிவு செய்யலாம்.</string>
-    <string name="onboarding_keep_take">இப்படியே வை</string>
 
     <!-- 05 Learning on the phone -->
     <string name="onboarding_learning_title">உங்கள் குரலை கற்றுக்கொள்கிறது</string>

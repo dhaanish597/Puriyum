@@ -64,6 +64,9 @@ public interface PhraseRepository {
         id: PhraseId,
         file: String?,
     )
+
+    /** Returns the stored family voice file name for [id], or null if none is set. */
+    public suspend fun familyVoiceFile(id: PhraseId): String? = null
 }
 
 internal class RoomPhraseRepository
@@ -140,6 +143,8 @@ internal class RoomPhraseRepository
             id: PhraseId,
             file: String?,
         ) = phrases.setFamilyVoiceFile(id.value, file)
+
+        override suspend fun familyVoiceFile(id: PhraseId): String? = phrases.get(id.value)?.familyVoiceFile
 
         @Suppress("LongParameterList")
         private suspend fun insertNew(

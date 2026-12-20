@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Encrypted .puriyum export bundles created in cacheDir/exports/ (CareConstants.EXPORTS_CACHE_DIR). -->
+    <cache-path name="exports" path="exports/" />
+</paths>

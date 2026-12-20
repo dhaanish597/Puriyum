@@ -2,11 +2,9 @@
 <resources>
     <!-- Shared care navigation & actions -->
     <string name="care_back_cd">Back</string>
-    <string name="care_close_cd">Close</string>
     <string name="care_delete">Delete</string>
     <string name="care_cancel">Cancel</string>
     <string name="care_keep">Keep</string>
-    <string name="care_retry">Try again</string>
     <string name="care_done">Done</string>
     <string name="care_nav_speak">Speak</string>
     <string name="care_nav_phrases">Phrases</string>
@@ -19,7 +17,6 @@
     <string name="care_tag_board">From board</string>
     <string name="care_tag_quick_reply">Quick reply</string>
     <string name="care_waveform_cd">Live voice level</string>
-    <string name="care_offline_ready">Offline ready</string>
 
     <!-- Caregiver PIN -->
     <string name="care_pin_title_unlock">Enter caregiver PIN</string>
@@ -33,7 +30,6 @@
     <string name="care_pin_sub_confirm">Enter the same 4 digits again.</string>
     <string name="care_pin_dots_cd">%1$d of 4 digits entered</string>
     <string name="care_pin_backspace_cd">Delete last digit</string>
-    <string name="care_pin_wrong">Wrong PIN. Try again.</string>
     <string name="care_pin_wrong_count">Wrong PIN (%1$d of %2$d tries).</string>
     <string name="care_pin_mismatch">PINs did not match. Try again.</string>
     <string name="care_pin_locked">Too many wrong tries. Wait %1$d s.</string>

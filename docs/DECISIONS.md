@@ -108,3 +108,9 @@ Every change to, or deviation from, `PURIYUM_SOURCE_OF_TRUTH.md` is recorded her
 - Decision: `TrainingProgress` carries `(stage, fraction, completedItems, totalItems)` instead of the `(stage, fraction, message)` signature sketched in §14.1.
 - Reason: INV-10 requires all user-visible text to come from Android string resources (`values/` and `values-ta/`), so `:core:data` emits structured counts and the UI renders localized messages.
 - Alternatives: return English strings from `:core:data` (violates INV-10 and breaks Tamil UI).
+
+## D-018 Removal of ONNX Runtime telemetry initializer and WorkManager service allowlist (2026-12-20)
+
+- Decision: `app/src/main/AndroidManifest.xml` removes `ai.onnxruntime.TelemetryInitializer` and `androidx.work.impl.diagnostics.DiagnosticsReceiver` using `tools:node="remove"`. `ExportedComponentScanner` allowlists `androidx.work.impl.background.systemjob.SystemJobService` only when guarded by `android:permission="android.permission.BIND_JOB_SERVICE"`.
+- Reason: `javap -c` on `onnxruntime-android` 1.32.0 confirmed `ai.onnxruntime.TelemetryInitializer.onCreate()` instantiates `ai.onnxruntime.telemetry.HttpClient`, which violates INV-07. WorkManager requires `SystemJobService` to remain exported with `BIND_JOB_SERVICE` on API 23+ for daily history retention.
+- Alternatives: drop WorkManager and lose scheduled 30-day retention, or allow arbitrary exported services (weakens §22.3).

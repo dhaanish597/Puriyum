@@ -25,7 +25,6 @@
     <string name="speak_listening">Listening…</string>
     <string name="speak_listening_en_sub">Listening…</string>
     <string name="speak_im_done">I\'m done</string>
-    <string name="speak_im_done_en_sub">I\'m done</string>
     <string name="speak_mic_start_cd">Start listening</string>
     <string name="speak_mic_stop_cd">Stop listening</string>
     <string name="speak_helper">Tap and speak your way. Puriyum shows what it heard before it says anything.</string>
@@ -46,7 +45,6 @@
     <string name="speak_heard_you_title">I heard</string>
     <string name="speak_heard_you_title_en_sub">I heard</string>
     <string name="speak_say_it">Say it</string>
-    <string name="speak_say_it_en_sub">Say it</string>
     <string name="speak_not_this_one">Not this one</string>
 
     <!-- 07 Did you mean? -->
@@ -94,7 +92,6 @@
     <string name="speak_conv_quick_thanks_ta">நன்றி</string>
     <string name="speak_conv_quick_thanks_en">Thank you</string>
     <string name="speak_conv_speak_again">Speak again</string>
-    <string name="speak_conv_speak_again_en_sub">Speak again</string>
 
     <!-- 10 Not sure, no guessing -->
     <string name="speak_ns_banner">Nothing was said out loud</string>

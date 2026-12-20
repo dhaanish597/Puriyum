@@ -25,7 +25,6 @@
     <string name="speak_listening">கேட்கிறது…</string>
     <string name="speak_listening_en_sub">Listening…</string>
     <string name="speak_im_done">முடிந்தது</string>
-    <string name="speak_im_done_en_sub">I\'m done</string>
     <string name="speak_mic_start_cd">கேட்கத் தொடங்கு</string>
     <string name="speak_mic_stop_cd">கேட்பதை நிறுத்து</string>
     <string name="speak_helper">தட்டி உங்கள் பாணியில் பேசுங்கள். பேசும் முன் Puriyum கேட்டதை காட்டும்.</string>
@@ -46,7 +45,6 @@
     <string name="speak_heard_you_title">நான் கேட்டது</string>
     <string name="speak_heard_you_title_en_sub">I heard</string>
     <string name="speak_say_it">சொல்லு</string>
-    <string name="speak_say_it_en_sub">Say it</string>
     <string name="speak_not_this_one">இது இல்லை</string>
 
     <!-- 07 Did you mean? -->
@@ -94,7 +92,6 @@
     <string name="speak_conv_quick_thanks_ta">நன்றி</string>
     <string name="speak_conv_quick_thanks_en">Thank you</string>
     <string name="speak_conv_speak_again">பேசுங்கள்</string>
-    <string name="speak_conv_speak_again_en_sub">Speak again</string>
 
     <!-- 10 Not sure, no guessing -->
     <string name="speak_ns_banner">எதுவும் சத்தமாக சொல்லப்படவில்லை</string>

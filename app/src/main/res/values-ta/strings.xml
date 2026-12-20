@@ -1,23 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">புரியும்</string>
-    <string name="route_welcome">வரவேற்பு</string>
-    <string name="route_consent">ஒப்புதல்</string>
-    <string name="route_choose_phrases">சொற்றொடர்களைத் தேர்வு செய்</string>
-    <string name="route_record">பதிவு செய்</string>
-    <string name="route_learning">கற்றுக்கொள்கிறது</string>
-    <string name="route_quick_test">விரைவுச் சோதனை</string>
-    <string name="route_import_model">மாதிரியை இறக்குமதி செய்</string>
-    <string name="route_speak">பேசு</string>
-    <string name="route_did_you_mean">இதுவா சொன்னீர்கள்</string>
-    <string name="route_medicine_check">மருந்து சரிபார்ப்பு</string>
-    <string name="route_not_sure">உறுதியாக இல்லை</string>
-    <string name="route_conversation">உரையாடல்</string>
-    <string name="route_board">சொற்றொடர் பலகை</string>
-    <string name="route_history">வரலாறு</string>
-    <string name="route_privacy">தனியுரிமை</string>
-    <string name="route_caregiver_pin">பராமரிப்பாளர் PIN</string>
-    <string name="route_caregiver">பராமரிப்பாளர்</string>
-    <string name="route_teach_phrase">சொற்றொடர் கற்பி</string>
-    <string name="route_on_device_ai">சாதனத்திலேயே AI</string>
 </resources>

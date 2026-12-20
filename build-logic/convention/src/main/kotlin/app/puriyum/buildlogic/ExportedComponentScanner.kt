@@ -11,9 +11,12 @@ import javax.xml.parsers.DocumentBuilderFactory
  * A component counts as exported when `android:exported="true"`, or when the attribute is missing and the
  * component declares an intent filter (the pre API 31 default). Launcher activities and launcher
  * activity aliases (an intent filter with action MAIN and category LAUNCHER) are allowed.
+ * WorkManager's `SystemJobService` is also allowed when guarded by `android.permission.BIND_JOB_SERVICE`.
  */
 object ExportedComponentScanner {
     private const val ANDROID_NS = "http://schemas.android.com/apk/res/android"
+    private const val WORK_JOB_SERVICE = "androidx.work.impl.background.systemjob.SystemJobService"
+    private const val BIND_JOB_SERVICE_PERMISSION = "android.permission.BIND_JOB_SERVICE"
     private val componentTags = listOf("activity", "activity-alias", "service", "receiver", "provider")
 
     /** Returns `tag name` for each exported component that is not the launcher, sorted and distinct. */
@@ -30,7 +33,7 @@ object ExportedComponentScanner {
                 val nodes = document.getElementsByTagName(tag)
                 (0 until nodes.length)
                     .map { nodes.item(it) as Element }
-                    .filter { isExported(it) && !isLauncher(tag, it) }
+                    .filter { isExported(it) && !isLauncher(tag, it) && !isProtectedWorkJobService(tag, it) }
                     .map { "$tag ${it.getAttributeNS(ANDROID_NS, "name")}" }
             }
         return found.distinct().sorted()
@@ -54,6 +57,11 @@ object ExportedComponentScanner {
                 hasChildNamed(filter, "category", "android.intent.category.LAUNCHER")
         }
     }
+
+    private fun isProtectedWorkJobService(tag: String, component: Element): Boolean =
+        tag == "service" &&
+            component.getAttributeNS(ANDROID_NS, "name") == WORK_JOB_SERVICE &&
+            component.getAttributeNS(ANDROID_NS, "permission") == BIND_JOB_SERVICE_PERMISSION
 
     private fun hasChildNamed(filter: Element, tag: String, name: String): Boolean {
         val nodes = filter.getElementsByTagName(tag)

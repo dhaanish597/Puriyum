@@ -2,11 +2,9 @@
 <resources>
     <!-- Shared care navigation & actions -->
     <string name="care_back_cd">பின்செல்</string>
-    <string name="care_close_cd">மூடு</string>
     <string name="care_delete">நீக்கு</string>
     <string name="care_cancel">ரத்து செய்</string>
     <string name="care_keep">வைத்திரு</string>
-    <string name="care_retry">மீண்டும் முயற்சி செய்</string>
     <string name="care_done">முடிந்தது</string>
     <string name="care_nav_speak">பேசு</string>
     <string name="care_nav_phrases">சொற்றொடர்கள்</string>
@@ -19,7 +17,6 @@
     <string name="care_tag_board">பலகையிலிருந்து</string>
     <string name="care_tag_quick_reply">விரைவு பதில்</string>
     <string name="care_waveform_cd">நேரடி குரல் அளவு</string>
-    <string name="care_offline_ready">ஆஃப்லைனில் தயார்</string>
 
     <!-- Caregiver PIN -->
     <string name="care_pin_title_unlock">பராமரிப்பாளர் PIN உள்ளிடவும்</string>
@@ -33,7 +30,6 @@
     <string name="care_pin_sub_confirm">அதே 4 இலக்கங்களை மீண்டும் உள்ளிடவும்.</string>
     <string name="care_pin_dots_cd">4 இலக்கங்களில் %1$d உள்ளிடப்பட்டது</string>
     <string name="care_pin_backspace_cd">கடைசி இலக்கத்தை நீக்கு</string>
-    <string name="care_pin_wrong">தவறான PIN. மீண்டும் முயற்சிக்கவும்.</string>
     <string name="care_pin_wrong_count">தவறான PIN (%1$d / %2$d முயற்சிகள்).</string>
     <string name="care_pin_mismatch">PIN பொருந்தவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
     <string name="care_pin_locked">பல தவறான முயற்சிகள். %1$d வினாடிகள் காத்திருக்கவும்.</string>

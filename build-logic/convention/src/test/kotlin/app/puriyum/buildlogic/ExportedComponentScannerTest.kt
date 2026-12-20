@@ -23,4 +23,32 @@ class ExportedComponentScannerTest {
                 "receiver androidx.profileinstaller.ProfileInstallReceiver",
             )
     }
+
+    @Test
+    fun `work manager SystemJobService is allowed only with BIND_JOB_SERVICE permission`() {
+        val protectedXml =
+            """
+            <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+              <application>
+                <service
+                  android:name="androidx.work.impl.background.systemjob.SystemJobService"
+                  android:exported="true"
+                  android:permission="android.permission.BIND_JOB_SERVICE" />
+              </application>
+            </manifest>
+            """.trimIndent()
+        val unprotectedXml =
+            """
+            <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+              <application>
+                <service
+                  android:name="androidx.work.impl.background.systemjob.SystemJobService"
+                  android:exported="true" />
+              </application>
+            </manifest>
+            """.trimIndent()
+        assertThat(ExportedComponentScanner.findDisallowed(protectedXml)).isEmpty()
+        assertThat(ExportedComponentScanner.findDisallowed(unprotectedXml))
+            .containsExactly("service androidx.work.impl.background.systemjob.SystemJobService")
+    }
 }
