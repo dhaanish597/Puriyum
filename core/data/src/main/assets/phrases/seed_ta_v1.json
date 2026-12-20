@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "language": "ta",
+  "categories": [
+    {
+      "id": "health",
+      "ta": "மருந்து",
+      "en": "Health",
+      "order": 1
+    },
+    {
+      "id": "needs",
+      "ta": "தேவை",
+      "en": "Needs",
+      "order": 2
+    },
+    {
+      "id": "family",
+      "ta": "குடும்பம்",
+      "en": "Family",
+      "order": 3
+    },
+    {
+      "id": "feel",
+      "ta": "உணர்வு",
+      "en": "Feelings",
+      "order": 4
+    },
+    {
+      "id": "out",
+      "ta": "வெளியே",
+      "en": "Out and about",
+      "order": 5
+    },
+    {
+      "id": "emergency",
+      "ta": "அவசரம்",
+      "en": "Emergency",
+      "order": 6
+    }
+  ],
+  "phrases": [
+    {
+      "id": "health.bp_tablet",
+      "category": "health",
+      "ta": "எனக்கு BP மாத்திரை வேணும்",
+      "en": "I need my BP tablet",
+      "critical": true,
+      "default": true
+    },
+    {
+      "id": "health.sugar_tablet",
+      "category": "health",
+      "ta": "எனக்கு சுகர் மாத்திரை வேணும்",
+      "en": "I need my sugar tablet",
+      "critical": true,
+      "default": true
+    },
+    {
+      "id": "health.pain",
+      "category": "health",
+      "ta": "எனக்கு வலிக்குது",
+      "en": "I am in pain",
+      "critical": true,
+      "default": true
+    },
+    {
+      "id": "health.call_doctor",
+      "category": "health",
+      "ta": "டாக்டரை கூப்பிடுங்க",
+      "en": "Please call the doctor",
+      "critical": true,
+      "default": true
+    },
+    {
+      "id": "health.sugar_test",
+      "category": "health",
+      "ta": "சுகர் டெஸ்ட் பண்ணணும்",
+      "en": "I need a sugar test",
+      "critical": true,
+      "default": false
+    },
+    {
+      "id": "health.dizzy",
+      "category": "health",
+      "ta": "தலை சுத்துது",
+      "en": "I feel dizzy",
+      "critical": true,
+      "default": false
+    },
+    {
+      "id": "health.took_tablet",
+      "category": "health",
+      "ta": "மாத்திரை போட்டாச்சு",
+      "en": "I have taken my tablet",
+      "critical": true,
+      "default": false
+    },
+    {
+      "id": "needs.water",
+      "category": "needs",
+      "ta": "தண்ணீர் வேணும்",
+      "en": "I need water",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "needs.toilet",
+      "category": "needs",
+      "ta": "கழிவறை போகணும்",
+      "en": "I need the toilet",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "needs.hungry",
+      "category": "needs",
+      "ta": "பசிக்குது",
+      "en": "I am hungry",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "needs.speak_slowly",
+      "category": "needs",
+      "ta": "மெதுவா பேசுங்க",
+      "en": "Please speak slowly",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "needs.say_again",
+      "category": "needs",
+      "ta": "இன்னொரு முறை சொல்லுங்க",
+      "en": "Please say it again",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "needs.wait",
+      "category": "needs",
+      "ta": "கொஞ்சம் இருங்க",
+      "en": "Please wait a moment",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "needs.cold",
+      "category": "needs",
+      "ta": "எனக்கு குளிருது",
+      "en": "I feel cold",
+      "critical": false,
+      "default": false
+    },
+    {
+      "id": "needs.fan",
+      "category": "needs",
+      "ta": "ஃபேன் போடுங்க",
+      "en": "Please switch on the fan",
+      "critical": false,
+      "default": false
+    },
+    {
+      "id": "needs.sit",
+      "category": "needs",
+      "ta": "உட்காரணும்",
+      "en": "I want to sit down",
+      "critical": false,
+      "default": false
+    },
+    {
+      "id": "needs.rest",
+      "category": "needs",
+      "ta": "ஓய்வு வேணும்",
+      "en": "I need rest",
+      "critical": false,
+      "default": false
+    },
+    {
+      "id": "family.call_son",
+      "category": "family",
+      "ta": "மகனுக்கு போன் பண்ணுங்க",
+      "en": "Please call my son",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "family.call_daughter",
+      "category": "family",
+      "ta": "மகளுக்கு போன் பண்ணுங்க",
+      "en": "Please call my daughter",
+      "critical": false,
+      "default": false
+    },
+    {
+      "id": "family.go_home",
+      "category": "family",
+      "ta": "வீட்டுக்கு போகணும்",
+      "en": "I want to go home",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "family.thanks",
+      "category": "family",
+      "ta": "நன்றி",
+      "en": "Thank you",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "family.hello",
+      "category": "family",
+      "ta": "வணக்கம்",
+      "en": "Hello",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "family.eaten",
+      "category": "family",
+      "ta": "சாப்பிட்டீங்களா?",
+      "en": "Have you eaten?",
+      "critical": false,
+      "default": false
+    },
+    {
+      "id": "feel.happy",
+      "category": "feel",
+      "ta": "எனக்கு சந்தோஷமா இருக்கு",
+      "en": "I am happy",
+      "critical": false,
+      "default": false
+    },
+    {
+      "id": "feel.scared",
+      "category": "feel",
+      "ta": "எனக்கு பயமா இருக்கு",
+      "en": "I am scared",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "feel.tired",
+      "category": "feel",
+      "ta": "எனக்கு களைப்பா இருக்கு",
+      "en": "I am tired",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "feel.dislike",
+      "category": "feel",
+      "ta": "எனக்கு பிடிக்கல",
+      "en": "I don't like this",
+      "critical": false,
+      "default": false
+    },
+    {
+      "id": "out.how_much",
+      "category": "out",
+      "ta": "இது எவ்வளவு?",
+      "en": "How much is this?",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "out.bill",
+      "category": "out",
+      "ta": "பில் குடுங்க",
+      "en": "Please give me the bill",
+      "critical": false,
+      "default": false
+    },
+    {
+      "id": "out.bus",
+      "category": "out",
+      "ta": "இந்த பஸ் எங்கே போகுது?",
+      "en": "Where does this bus go?",
+      "critical": false,
+      "default": false
+    },
+    {
+      "id": "out.be_patient",
+      "category": "out",
+      "ta": "நான் பேச கஷ்டப்படுறேன், பொறுமையா கேளுங்க",
+      "en": "I have difficulty speaking, please be patient",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "out.withdraw",
+      "category": "out",
+      "ta": "பணம் எடுக்கணும்",
+      "en": "I need to withdraw money",
+      "critical": false,
+      "default": false
+    },
+    {
+      "id": "out.yes",
+      "category": "out",
+      "ta": "ஆமாம்",
+      "en": "Yes",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "out.no",
+      "category": "out",
+      "ta": "இல்லை",
+      "en": "No",
+      "critical": false,
+      "default": true
+    },
+    {
+      "id": "emergency.chest_pain",
+      "category": "emergency",
+      "ta": "நெஞ்சு வலிக்குது",
+      "en": "I have chest pain",
+      "critical": true,
+      "default": false
+    },
+    {
+      "id": "emergency.breathless",
+      "category": "emergency",
+      "ta": "எனக்கு மூச்சு வாங்குது",
+      "en": "I am breathless",
+      "critical": true,
+      "default": false
+    },
+    {
+      "id": "emergency.help",
+      "category": "emergency",
+      "ta": "உதவி பண்ணுங்க",
+      "en": "Please help me",
+      "critical": true,
+      "default": true
+    }
+  ]
+}
