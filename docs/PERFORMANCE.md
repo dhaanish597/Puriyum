@@ -58,15 +58,15 @@ Current measured artifacts:
 
 ABI splits are planned for P2 to meet the 45 MB generic APK target (see [ROADMAP.md](ROADMAP.md)).
 
-## Android phone timings (not yet measured)
+## Android phone timings
 
-Targets below come from `PURIYUM_SOURCE_OF_TRUTH.md` section 24. No Android phone was connected during M0 to M9 (`adb devices` was empty).
+Targets below come from `PURIYUM_SOURCE_OF_TRUTH.md` section 24. Device QA used an Android 14 Galaxy F15. The successful recovery run used synthetic Tamil played into the phone microphone and reused some cached feature extraction.
 
 | Metric | Target Galaxy F15 (P0) | Measured Galaxy F15 | Target iQOO 16 (P2) | Measured iQOO 16 |
 |---|---|---|---|---|
-| End of speech to candidates shown | <= 1.2 s (CPU int8 encoder) | not yet measured | <= 250 ms | not yet measured |
+| End of speech to candidates shown | <= 1.2 s (CPU int8 encoder) | 2.6 and 2.9 s from Checking to reject in two screen-recorded trials. This excludes the time before Checking. | <= 250 ms | not yet measured |
 | MFCC-only fallback latency | <= 150 ms | not yet measured | <= 50 ms | not yet measured |
-| Training 24x2 takes, full pipeline | <= 120 s | not yet measured | <= 20 s | not yet measured |
+| Training 24x2 takes, full pipeline | <= 120 s | ~160 s for the 20-phrase, 46-take recovery run on Debug. The reference 24-phrase workload was not measured. | <= 20 s | not yet measured |
 | Incremental retrain (1 new phrase) | <= 60 s | not yet measured | <= 10 s | not yet measured |
 | Idle CPU (Home, not listening) | ~0% (no polling, no running coroutines) | not yet measured | ~0% | not yet measured |
 | UI frame rate | 60 fps during waveform animation, no jank > 2 frames | not yet measured | 120 fps capable | not yet measured |

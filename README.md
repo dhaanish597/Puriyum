@@ -2,9 +2,11 @@
 
 An offline Android app that learns the speech of a stroke survivor or a person with cerebral palsy on the phone and speaks their chosen phrases clearly in Tamil.
 
-![CI](https://img.shields.io/badge/CI-workflow%20committed%2C%20not%20yet%20run-lightgrey)
+[![CI](https://github.com/dhaanish597/Puriyum/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dhaanish597/Puriyum/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/license-Apache--2.0-blue)
 ![minSdk](https://img.shields.io/badge/minSdk-26-green)
+
+[Download the Android APK](https://github.com/dhaanish597/Puriyum/releases/tag/v0.1.0-prototype) · [Watch the Galaxy F15 demo](https://youtu.be/Y0px_VgJie4)
 
 ## The problem
 
@@ -12,13 +14,15 @@ About 9.4 million people in India live after a stroke, with over 12.5 lakh new s
 
 ## What it does
 
-- Learns a user's own closed set of phrases (up to 60) from 2 takes each, directly on the phone with no internet connection.
+- Learns a user's own closed set of phrases (up to 60) from two takes per everyday phrase and three per critical phrase, directly on the phone with no internet connection.
 - Speaks chosen phrases clearly in Tamil using Android Text-to-Speech (with English fallback) or recorded family voice clips.
 - Requires explicit user confirmation before any audio output, and a second confirmation on Medicine check for medicine, pain and emergency phrases.
 - Provides a quick phrase board with optional dwell-to-select, two-way conversation captions (Android on-device speech recognition), and 30-day auto-deleted local history.
 - Includes PIN-locked caregiver tools for phrase quality review, re-recording, teaching new phrases, family-only words, and encrypted `.puriyum` model transfer between phones.
 
-Screenshots are not yet added. After real device capture, add them at `docs/images/screens.png` (see [HUMAN_TASKS.md](HUMAN_TASKS.md)). No mock screenshots are committed.
+![Four Galaxy F15 screenshots showing Tamil setup, offline learning, medicine confirmation and an unsure result](docs/images/screens.png)
+
+On a Galaxy F15 in airplane mode, a 20-phrase recovery run completed after one phrase with a missing recording was deselected. The run used synthetic Tamil inputs through the phone microphone. Android used the installed English TTS fallback on that device. Real-user recognition accuracy is still unmeasured.
 
 ## How it works
 
@@ -77,7 +81,7 @@ Puriyum follows three runtime rules:
 
 ## Privacy
 
-- **Offline-only architecture**: [`app/src/main/AndroidManifest.xml`](app/src/main/AndroidManifest.xml) removes `INTERNET`, `ACCESS_NETWORK_STATE` and `ACCESS_WIFI_STATE` with `tools:node="remove"`, and sets `android:allowBackup="false"`, `android:fullBackupContent="false"` and `android:usesCleartextTraffic="false"`. The Gradle task `verifyNoNetworkPermissions` checks the merged manifest during `check` and `assemble`. Only `RECORD_AUDIO` and `VIBRATE` are requested.
+- **Offline-only architecture**: [`app/src/main/AndroidManifest.xml`](app/src/main/AndroidManifest.xml) removes `INTERNET`, `ACCESS_NETWORK_STATE` and `ACCESS_WIFI_STATE` with `tools:node="remove"`, and sets `android:allowBackup="false"`, `android:fullBackupContent="false"` and `android:usesCleartextTraffic="false"`. The Gradle task `verifyNoNetworkPermissions` checks the merged manifest during `check` and `assemble`. The app declares `RECORD_AUDIO` and `VIBRATE`. The merged APK also declares WorkManager dependencies and an app-scoped receiver permission. Android reported no network permissions.
 - **Encryption at rest**: `puriyum.db` is encrypted with SQLCipher 4.22.0 using a 32-byte random passphrase wrapped by an AES-256-GCM master key in Android Keystore (`puriyum_master`). Voice recordings and features are stored as AES-256-GCM files via `EncryptedFileStore`.
 - **Telemetry removed**: `onnxruntime-android` 1.32.0 registers `ai.onnxruntime.TelemetryInitializer`, which instantiates `ai.onnxruntime.telemetry.HttpClient`. Puriyum removes that provider in the manifest (see [ADR-0005](docs/adr/0005-ort-telemetry-removal-and-d011-int8-packaging.md) and [D-018](docs/DECISIONS.md)).
 - **Delete everything**: `WipeAllDataUseCase` stops audio, cancels WorkManager jobs, closes the database, deletes database files, audio directories, model caches and DataStore files, and deletes the Keystore master key.
@@ -95,7 +99,7 @@ Puriyum follows three runtime rules:
 | ORT int8 encoder single encode (1.5 s input) | Host Mac (Apple silicon, JVM) | 52.76 ms (warm-up 60.95 ms) |
 | `:tools:eval` total mean latency (`mfcc-only`) | Host Mac (Apple silicon, JVM) | 7.6 ms |
 | `:tools:eval` total mean latency (`whisper-tiny-int8`) | Host Mac (Apple silicon, JVM) | 78.4 ms |
-| Android phone timings (Galaxy F15, iQOO 16) | Android device | **not yet measured** |
+| On-phone training recovery (20 phrases, 46 recordings) | Galaxy F15, Debug, some cached features | ~160 s |
 | Real dysarthric speaker accuracy | Consented volunteers | **not yet measured** |
 
 See [docs/PERFORMANCE.md](docs/PERFORMANCE.md) for the full breakdown and Android target budgets.
