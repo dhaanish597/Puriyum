@@ -15,6 +15,7 @@ import java.util.UUID
 import javax.inject.Inject
 
 /** Categories and phrases: the board content. */
+@Suppress("TooManyFunctions")
 public interface PhraseRepository {
     /** All categories in board order. */
     public fun observeCategories(): Flow<List<Category>>
