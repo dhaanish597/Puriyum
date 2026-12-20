@@ -84,3 +84,21 @@ Every change to, or deviation from, `PURIYUM_SOURCE_OF_TRUTH.md` is recorded her
 - Haptics: the dwell-to-select tick uses `HapticFeedbackType.LongPress`, the documented fallback in §6.5, because a softer tick type is not available in the pinned Compose version.
 - File naming: four component files that hold a small family of related composables (`Buttons.kt`, `StatTile.kt`, `StageRow.kt`, `CategoryChips.kt`) suppress detekt `MatchingDeclarationName` at file level.
 - Alternatives: static font instances generated locally (adds a tool step), Robolectric snapshot builds (not stable).
+
+## D-014 Seed phrase pack has 21 default phrases (2026-12-20)
+
+- Decision: `core/data/src/main/assets/phrases/seed_ta_v1.json` keeps 21 phrases marked `default: true`, matching the table in §8 of the source of truth rather than the prose count "20".
+- Reason: the §8 table is the row-by-row specification of the seed pack (6 categories, 37 phrases, 21 defaults).
+- Alternatives: drop one default row arbitrarily to match the prose number.
+
+## D-015 SQLCipher 4.22.0 passphrase array retention (2026-12-20)
+
+- Decision: `DataModule.provideDatabase` loads a fresh copy of the database passphrase via `databaseKey.load()` and does not zero that array immediately after constructing `SupportOpenHelperFactory(passphrase)`.
+- Reason: `javap` on `sqlcipher-android-4.22.0-runtime.jar` confirmed that `SupportOpenHelperFactory(byte[])` passes the array reference directly to `SupportHelper` and `SQLiteOpenHelper.mPassword` without copying it. Zeroing it immediately would cause SQLCipher to open `puriyum.db` with all-zero bytes.
+- Alternatives: fork or reflect into `SQLiteOpenHelper` internals. Rejected as brittle across SQLCipher updates.
+
+## D-016 `SelectionOrigin` interface and `HeadAugmenter` ordering (2026-12-20)
+
+- Decision: `SelectionOrigin` lives in `:core:model` as a `public interface` implemented by `ClickEvent` in `:core:ui`, because `:core:recognition` is pure JVM and cannot depend on `:core:ui`. `HeadAugmenter` applies frame-subset re-pooling, then within-class mixup, then Gaussian noise and L2 re-normalisation.
+- Reason: keeping `:core:recognition` Android-free (§9.2) requires sharing the marker interface through `:core:model`. Applying mixup before noise + L2 re-normalisation guarantees unit-norm outputs and consistent noise scale.
+- Alternatives: move `SelectionOrigin` to `:core:ui` (would violate `:core:recognition` dependency rules) or add a separate marker module (unnecessary complexity).
