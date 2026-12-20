@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared onboarding -->
+    <string name="onboarding_back_cd">Back</string>
+    <string name="onboarding_step_label">%1$d / %2$d</string>
+    <string name="onboarding_cancel">Cancel</string>
+    <string name="onboarding_save">Save</string>
+    <string name="onboarding_medicine_tag">MEDICINE</string>
+    <string name="onboarding_family_word_tag">FAMILY</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_try_again">Try again</string>
+
+    <!-- 01 Welcome -->
+    <string name="onboarding_works_offline">Works offline</string>
+    <string name="onboarding_version_label">v0.1 prototype</string>
+    <string name="onboarding_logo_glyph">பு</string>
+    <string name="onboarding_logo_cd">Puriyum logo</string>
+    <string name="onboarding_app_name">Puriyum</string>
+    <string name="onboarding_app_name_en_sub">It will be understood</string>
+    <string name="onboarding_tagline">Your words, understood the first time.</string>
+    <string name="onboarding_tagline_en_sub">Your words, understood the first time.</string>
+    <string name="onboarding_welcome_body">Puriyum learns how you speak, on this phone, and says it clearly out loud.</string>
+    <string name="onboarding_choose_language">Choose your language</string>
+    <string name="onboarding_choose_language_en_sub">Choose your language</string>
+    <string name="onboarding_lang_ta">தமிழ்</string>
+    <string name="onboarding_lang_en">English</string>
+    <string name="onboarding_start_setup">Start setup</string>
+    <string name="onboarding_start_setup_en_sub">Start setup</string>
+    <string name="onboarding_have_model">I already have a voice model</string>
+
+    <!-- 02 Privacy and consent -->
+    <string name="onboarding_consent_title">Your voice stays on this phone</string>
+    <string name="onboarding_consent_title_en_sub">Your voice stays on this phone</string>
+    <string name="onboarding_consent_sub">Nothing is uploaded, ever. You can delete it at any time.</string>
+    <string name="onboarding_reassure_record_title">Recorded on the phone</string>
+    <string name="onboarding_reassure_record_body">You say about 30 phrases, twice each.</string>
+    <string name="onboarding_learned_ai_chip">Learned on the AI chip</string>
+    <string name="onboarding_learned_this_phone">Learned on this phone</string>
+    <string name="onboarding_reassure_learn_body">Your personal model is built right here, in minutes.</string>
+    <string name="onboarding_reassure_delete_title">You can delete it anytime</string>
+    <string name="onboarding_reassure_delete_body">One tap removes every recording and the model.</string>
+    <string name="onboarding_who_setup">Who is setting up today?</string>
+    <string name="onboarding_who_setup_en_sub">Who is setting up today?</string>
+    <string name="onboarding_who_self">Myself</string>
+    <string name="onboarding_who_self_en_sub">Myself</string>
+    <string name="onboarding_who_therapist">With therapist</string>
+    <string name="onboarding_who_therapist_en_sub">With therapist</string>
+    <string name="onboarding_who_family">With family</string>
+    <string name="onboarding_who_family_en_sub">With family</string>
+    <string name="onboarding_name_label">What should Puriyum call you? (optional)</string>
+    <string name="onboarding_name_hint">Your name</string>
+    <string name="onboarding_consent_check">I agree to record my voice for my own use. I can stop or delete it at any time.</string>
+    <string name="onboarding_consent_check_en_sub">I agree to record my voice for my own use. I can stop or delete it at any time.</string>
+    <string name="onboarding_consent_continue">I agree, continue</string>
+    <string name="onboarding_consent_continue_en_sub">Continue</string>
+
+    <!-- 03 Choose phrases -->
+    <string name="onboarding_choose_title">Phrases you say every day</string>
+    <string name="onboarding_choose_title_en_sub">Phrases you say every day</string>
+    <string name="onboarding_choose_sub">Pick the phrases you say most. Your therapist can help.</string>
+    <string name="onboarding_category_all">All</string>
+    <string name="onboarding_add_own">+ My own phrase</string>
+    <string name="onboarding_add_family_word">+ Family-only word</string>
+    <string name="onboarding_picked_counter">%1$d / %2$d phrases picked</string>
+    <string name="onboarding_pick_minimum">Pick at least %1$d phrases to start</string>
+    <string name="onboarding_pick_max_reached">Maximum of %1$d phrases reached</string>
+    <string name="onboarding_start_recording">Start recording</string>
+    <string name="onboarding_seed_error">Could not load default phrases. Please try again.</string>
+    <string name="onboarding_custom_dialog_title">Add your own phrase</string>
+    <string name="onboarding_custom_ta_label">Phrase in Tamil (required)</string>
+    <string name="onboarding_custom_en_label">Meaning in English (optional)</string>
+    <string name="onboarding_custom_category_label">Category</string>
+    <string name="onboarding_custom_critical_toggle">This is about medicine, pain or an emergency</string>
+    <string name="onboarding_family_dialog_title">Add a family-only word</string>
+    <string name="onboarding_family_word_label">Your word or sound (required)</string>
+    <string name="onboarding_family_meaning_ta_label">Meaning in Tamil (required)</string>
+    <string name="onboarding_family_meaning_en_label">Meaning in English (optional)</string>
+    <string name="onboarding_required_field_error">Please fill in the required fields.</string>
+
+    <!-- 04 Record a phrase -->
+    <string name="onboarding_record_progress">Phrase %1$d of %2$d · about %3$d min left</string>
+    <string name="onboarding_record_critical_note">Always confirmed before speaking</string>
+    <string name="onboarding_record_say_twice">Say it your way, 2 times</string>
+    <string name="onboarding_record_say_twice_en_sub">Say it your way, 2 times</string>
+    <string name="onboarding_record_say_three">Say it your way, 3 times</string>
+    <string name="onboarding_record_say_three_en_sub">Say it your way, 3 times</string>
+    <string name="onboarding_record_reassure">No need to say it clearly. Puriyum learns the way you say it.</string>
+    <string name="onboarding_take_label">Take %1$d</string>
+    <string name="onboarding_take_done">Saved</string>
+    <string name="onboarding_listening">Listening…</string>
+    <string name="onboarding_listening_en_sub">Listening…</string>
+    <string name="onboarding_mic_start_cd">Start recording</string>
+    <string name="onboarding_mic_stop_cd">Stop recording</string>
+    <string name="onboarding_waveform_cd">Live voice level</string>
+    <string name="onboarding_record_again">Record again</string>
+    <string name="onboarding_next_phrase">Next phrase</string>
+    <string name="onboarding_finish_recording">Start learning</string>
+    <string name="onboarding_perm_title">Microphone access needed</string>
+    <string name="onboarding_perm_body">Puriyum needs the microphone to record your phrases. Everything stays on this phone.</string>
+    <string name="onboarding_open_settings">Open settings</string>
+    <string name="onboarding_allow_mic">Allow microphone</string>
+    <string name="onboarding_low_storage">Less than 50 MB of storage is free. Free up space to record.</string>
+    <string name="onboarding_mic_unavailable">Could not start the microphone. Please try again.</string>
+    <string name="onboarding_mic_interrupted">Recording was interrupted. Please try once more.</string>
+    <string name="onboarding_save_failed">Could not save that recording. Please try again.</string>
+    <string name="take_too_short">I didn\'t hear anything. Hold the phone closer.</string>
+    <string name="take_too_long">A bit long. Try keeping it under 6 seconds.</string>
+    <string name="take_too_quiet">A bit quiet. Try once more, closer to the phone.</string>
+    <string name="take_clipped">A bit too loud. Hold the phone slightly further back.</string>
+    <string name="take_inconsistent">This sounded quite different from Take 1. You can keep it or record again.</string>
+    <string name="onboarding_keep_take">Keep anyway</string>
+
+    <!-- 05 Learning on the phone -->
+    <string name="onboarding_learning_title">Learning your voice</string>
+    <string name="onboarding_learning_title_en_sub">Learning your voice, on this phone</string>
+    <string name="onboarding_learning_sub_ai_chip">On the AI chip, no internet</string>
+    <string name="onboarding_learning_sub_this_phone">All on this phone, no internet</string>
+    <string name="onboarding_learning_progress_cd">Learning %1$d percent done</string>
+    <string name="onboarding_airplane_on">Airplane mode on. Nothing leaves the phone.</string>
+    <string name="onboarding_airplane_off">Works without internet. Nothing leaves the phone.</string>
+    <string name="onboarding_stage_step">Step %1$d of %2$d</string>
+    <string name="onboarding_stage_done">Done</string>
+    <string name="onboarding_stage_now">Now</string>
+    <string name="onboarding_stage_pending">Waiting</string>
+    <string name="onboarding_stage_load_title">Reading your %1$d recordings</string>
+    <string name="onboarding_stage_load_sub">%1$d phrases selected</string>
+    <string name="onboarding_stage_encode_title">Turning sound into patterns</string>
+    <string name="onboarding_stage_encode_sub_ai_chip">Speech encoder on the AI chip</string>
+    <string name="onboarding_stage_encode_sub_this_phone">Speech encoder on this phone</string>
+    <string name="onboarding_stage_train_title">Building your personal model</string>
+    <string name="onboarding_stage_train_sub">Trained on this phone, no cloud</string>
+    <string name="onboarding_stage_validate_title">Checking every phrase</string>
+    <string name="onboarding_stage_validate_sub">Weak phrases get flagged for a re-record</string>
+    <string name="onboarding_weak_summary">%1$d phrases need one more try</string>
+    <string name="onboarding_fix_now">Fix now</string>
+    <string name="onboarding_learning_try">Try 5 test phrases</string>
+    <string name="onboarding_learning_error_title">Could not finish learning</string>
+    <string name="onboarding_learning_error_body">Your recordings are safe. Please try again.</string>
+    <string name="onboarding_learning_not_enough">Record at least 2 phrases with 2 takes each to build your model.</string>
+    <string name="onboarding_back_to_record">Go back to recording</string>
+
+    <!-- 06 QuickTest -->
+    <string name="onboarding_qt_title">Quick test</string>
+    <string name="onboarding_qt_title_en_sub">Try your new voice model</string>
+    <string name="onboarding_qt_progress">%1$d of %2$d</string>
+    <string name="onboarding_qt_prompt">Say this phrase:</string>
+    <string name="onboarding_qt_checking">Checking…</string>
+    <string name="onboarding_qt_matched">Understood first time</string>
+    <string name="onboarding_qt_missed">Did not match that time</string>
+    <string name="onboarding_qt_heard">Heard: %1$s</string>
+    <string name="onboarding_qt_no_model">No voice model is ready yet. Please train your model first.</string>
+    <string name="onboarding_qt_ready_title">You\'re ready</string>
+    <string name="onboarding_qt_ready_title_en_sub">You\'re ready</string>
+    <string name="onboarding_qt_summary">%1$d of %2$d understood first time</string>
+    <string name="onboarding_qt_finish">Start using Puriyum</string>
+</resources>

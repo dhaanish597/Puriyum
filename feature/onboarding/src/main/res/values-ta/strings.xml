@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared onboarding -->
+    <string name="onboarding_back_cd">பின்செல்</string>
+    <string name="onboarding_step_label">%1$d / %2$d</string>
+    <string name="onboarding_cancel">ரத்து</string>
+    <string name="onboarding_save">சேமி</string>
+    <string name="onboarding_medicine_tag">மருந்து</string>
+    <string name="onboarding_family_word_tag">குடும்பம்</string>
+    <string name="onboarding_next">அடுத்து</string>
+    <string name="onboarding_skip">தவிர்</string>
+    <string name="onboarding_try_again">மீண்டும் முயற்சி</string>
+
+    <!-- 01 Welcome -->
+    <string name="onboarding_works_offline">இணையம் இன்றி இயங்கும்</string>
+    <string name="onboarding_version_label">v0.1 முன்மாதிரி</string>
+    <string name="onboarding_logo_glyph">பு</string>
+    <string name="onboarding_logo_cd">புரியும் சின்னம்</string>
+    <string name="onboarding_app_name">புரியும்</string>
+    <string name="onboarding_app_name_en_sub">Puriyum</string>
+    <string name="onboarding_tagline">உங்கள் வார்த்தைகள், முதல் முறையிலேயே புரியும்.</string>
+    <string name="onboarding_tagline_en_sub">Your words, understood the first time.</string>
+    <string name="onboarding_welcome_body">நீங்கள் பேசும் விதத்தை இந்த போனிலேயே கற்றுக்கொண்டு, தெளிவாக தமிழில் சொல்லும்.</string>
+    <string name="onboarding_choose_language">மொழி</string>
+    <string name="onboarding_choose_language_en_sub">Choose your language</string>
+    <string name="onboarding_lang_ta">தமிழ்</string>
+    <string name="onboarding_lang_en">English</string>
+    <string name="onboarding_start_setup">தொடங்கலாம்</string>
+    <string name="onboarding_start_setup_en_sub">Start setup</string>
+    <string name="onboarding_have_model">என்னிடம் ஏற்கனவே குரல் மாதிரி உள்ளது</string>
+
+    <!-- 02 Privacy and consent -->
+    <string name="onboarding_consent_title">உங்கள் குரல் இந்த போனிலேயே இருக்கும்</string>
+    <string name="onboarding_consent_title_en_sub">Your voice stays on this phone</string>
+    <string name="onboarding_consent_sub">எதுவும் பதிவேற்றப்படாது. எப்போது வேண்டுமானாலும் நீக்கலாம்.</string>
+    <string name="onboarding_reassure_record_title">போனிலேயே பதிவு செய்யப்படும்</string>
+    <string name="onboarding_reassure_record_body">சுமார் 30 சொற்றொடர்களை தலா 2 முறை கூறுங்கள்.</string>
+    <string name="onboarding_learned_ai_chip">AI சிப்பில் கற்றுக்கொள்ளப்படும்</string>
+    <string name="onboarding_learned_this_phone">இந்த போனிலேயே கற்றுக்கொள்ளப்படும்</string>
+    <string name="onboarding_reassure_learn_body">உங்கள் தனிப்பட்ட மாதிரி சில நிமிடங்களில் இங்கேயே உருவாக்கப்படும்.</string>
+    <string name="onboarding_reassure_delete_title">எப்போது வேண்டுமானாலும் நீக்கலாம்</string>
+    <string name="onboarding_reassure_delete_body">ஒரே தட்டில் அனைத்து பதிவுகளும் மாதிரியும் நீங்கும்.</string>
+    <string name="onboarding_who_setup">இன்று யார் அமைக்கிறார்கள்?</string>
+    <string name="onboarding_who_setup_en_sub">Who is setting up today?</string>
+    <string name="onboarding_who_self">நானே</string>
+    <string name="onboarding_who_self_en_sub">Myself</string>
+    <string name="onboarding_who_therapist">தெரபிஸ்ட்</string>
+    <string name="onboarding_who_therapist_en_sub">With therapist</string>
+    <string name="onboarding_who_family">குடும்பம்</string>
+    <string name="onboarding_who_family_en_sub">With family</string>
+    <string name="onboarding_name_label">புரியும் உங்களை என்னவென்று அழைக்க வேண்டும்? (விருப்பம்)</string>
+    <string name="onboarding_name_hint">உங்கள் பெயர்</string>
+    <string name="onboarding_consent_check">என் குரலை பதிவு செய்ய ஒப்புக்கொள்கிறேன்.</string>
+    <string name="onboarding_consent_check_en_sub">I agree to record my voice for my own use. I can stop or delete it at any time.</string>
+    <string name="onboarding_consent_continue">ஒப்புக்கொள்கிறேன்</string>
+    <string name="onboarding_consent_continue_en_sub">Continue</string>
+
+    <!-- 03 Choose phrases -->
+    <string name="onboarding_choose_title">தினமும் சொல்லும் வார்த்தைகள்</string>
+    <string name="onboarding_choose_title_en_sub">Phrases you say every day</string>
+    <string name="onboarding_choose_sub">நீங்கள் அதிகம் பேசும் சொற்றொடர்களைத் தேர்ந்தெடுங்கள். தெரபிஸ்ட் உதவலாம்.</string>
+    <string name="onboarding_category_all">எல்லாம்</string>
+    <string name="onboarding_add_own">+ என் சொந்த சொற்றொடர்</string>
+    <string name="onboarding_add_family_word">+ குடும்பச் சொல்</string>
+    <string name="onboarding_picked_counter">%1$d / %2$d சொற்றொடர்கள் தேர்வு</string>
+    <string name="onboarding_pick_minimum">தொடங்க குறைந்தது %1$d சொற்றொடர்களைத் தேர்வு செய்க</string>
+    <string name="onboarding_pick_max_reached">அதிகபட்சம் %1$d சொற்றொடர்கள் மட்டும்</string>
+    <string name="onboarding_start_recording">பதிவு தொடங்கலாம்</string>
+    <string name="onboarding_seed_error">இயல்பு சொற்றொடர்களை ஏற்ற முடியவில்லை. மீண்டும் முயற்சி செய்க.</string>
+    <string name="onboarding_custom_dialog_title">உங்கள் சொந்த சொற்றொடர்</string>
+    <string name="onboarding_custom_ta_label">தமிழ் சொற்றொடர் (கட்டாயம்)</string>
+    <string name="onboarding_custom_en_label">ஆங்கிலப் பொருள் (விருப்பம்)</string>
+    <string name="onboarding_custom_category_label">பிரிவு</string>
+    <string name="onboarding_custom_critical_toggle">இது மருந்து, வலி அல்லது அவசரம் பற்றியது</string>
+    <string name="onboarding_family_dialog_title">குடும்பச் சொல் சேர்க்க</string>
+    <string name="onboarding_family_word_label">உங்கள் சொல் அல்லது ஒலி (கட்டாயம்)</string>
+    <string name="onboarding_family_meaning_ta_label">தமிழ் பொருள் (கட்டாயம்)</string>
+    <string name="onboarding_family_meaning_en_label">ஆங்கிலப் பொருள் (விருப்பம்)</string>
+    <string name="onboarding_required_field_error">கட்டாயப் புலங்களை நிரப்பவும்.</string>
+
+    <!-- 04 Record a phrase -->
+    <string name="onboarding_record_progress">சொற்றொடர் %1$d / %2$d · சுமார் %3$d நிமிடம்</string>
+    <string name="onboarding_record_critical_note">பேசுவதற்கு முன் எப்போதும் உறுதிப்படுத்தப்படும்</string>
+    <string name="onboarding_record_say_twice">உங்கள் பாணியில் 2 முறை சொல்லுங்கள்</string>
+    <string name="onboarding_record_say_twice_en_sub">Say it your way, 2 times</string>
+    <string name="onboarding_record_say_three">உங்கள் பாணியில் 3 முறை சொல்லுங்கள்</string>
+    <string name="onboarding_record_say_three_en_sub">Say it your way, 3 times</string>
+    <string name="onboarding_record_reassure">தெளிவாக சொல்லத் தேவையில்லை. நீங்கள் சொல்லும் விதத்தையே புரியும் கற்றுக்கொள்ளும்.</string>
+    <string name="onboarding_take_label">பதிவு %1$d</string>
+    <string name="onboarding_take_done">சேமிக்கப்பட்டது</string>
+    <string name="onboarding_listening">கேட்கிறது…</string>
+    <string name="onboarding_listening_en_sub">Listening…</string>
+    <string name="onboarding_mic_start_cd">பதிவு தொடங்கு</string>
+    <string name="onboarding_mic_stop_cd">பதிவை நிறுத்து</string>
+    <string name="onboarding_waveform_cd">நேரடி குரல் அளவு</string>
+    <string name="onboarding_record_again">மீண்டும் பதிவு</string>
+    <string name="onboarding_next_phrase">அடுத்த சொற்றொடர்</string>
+    <string name="onboarding_finish_recording">கற்கத் தொடங்கு</string>
+    <string name="onboarding_perm_title">மைக்ரோஃபோன் அனுமதி தேவை</string>
+    <string name="onboarding_perm_body">உங்கள் சொற்றொடர்களைப் பதிவு செய்ய மைக்ரோஃபோன் அனுமதி தேவை. அனைத்தும் இந்த போனிலேயே இருக்கும்.</string>
+    <string name="onboarding_open_settings">அமைப்புகளைத் திற</string>
+    <string name="onboarding_allow_mic">அனுமதி வழங்கு</string>
+    <string name="onboarding_low_storage">50 MB-க்குக் குறைவான சேமிப்பு இடம் உள்ளது. இடம் காலி செய்து மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="onboarding_mic_unavailable">மைக்ரோஃபோனைத் தொடங்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="onboarding_mic_interrupted">பதிவு தடைபட்டது. மீண்டும் ஒருமுறை முயற்சிக்கவும்.</string>
+    <string name="onboarding_save_failed">அந்தப் பதிவைச் சேமிக்க முடியவில்லை. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="take_too_short">ஒன்றும் கேட்கவில்லை. போனை அருகில் பிடிக்கவும்.</string>
+    <string name="take_too_long">சற்று நீளமாக உள்ளது. 6 வினாடிகளுக்குள் சொல்லுங்கள்.</string>
+    <string name="take_too_quiet">குரல் சற்று மெதுவாக உள்ளது. போனை அருகில் பிடித்து மீண்டும் கூறுங்கள்.</string>
+    <string name="take_clipped">குரல் சற்று அதிக சத்தமாக உள்ளது. போனை சற்று தள்ளிப் பிடிக்கவும்.</string>
+    <string name="take_inconsistent">இது முதல் பதிவிலிருந்து வேறுபட்டு உள்ளது. வைத்திருக்கலாம் அல்லது மீண்டும் பதிவு செய்யலாம்.</string>
+    <string name="onboarding_keep_take">இப்படியே வை</string>
+
+    <!-- 05 Learning on the phone -->
+    <string name="onboarding_learning_title">உங்கள் குரலை கற்றுக்கொள்கிறது</string>
+    <string name="onboarding_learning_title_en_sub">Learning your voice, on this phone</string>
+    <string name="onboarding_learning_sub_ai_chip">AI சிப்பில், இணையம் இல்லை</string>
+    <string name="onboarding_learning_sub_this_phone">இந்த போனிலேயே, இணையம் இல்லை</string>
+    <string name="onboarding_learning_progress_cd">%1$d சதவீதம் கற்றுக்கொள்ளப்பட்டது</string>
+    <string name="onboarding_airplane_on">விமானப் பயன்முறை இயக்கத்தில் உள்ளது. எதுவும் போனை விட்டு வெளியேறாது.</string>
+    <string name="onboarding_airplane_off">இணையம் இன்றி இயங்கும். எதுவும் போனை விட்டு வெளியேறாது.</string>
+    <string name="onboarding_stage_step">படி %1$d / %2$d</string>
+    <string name="onboarding_stage_done">முடிந்தது</string>
+    <string name="onboarding_stage_now">இப்போது</string>
+    <string name="onboarding_stage_pending">காத்திருக்கிறது</string>
+    <string name="onboarding_stage_load_title">உங்கள் %1$d பதிவுகளைப் படிக்கிறது</string>
+    <string name="onboarding_stage_load_sub">%1$d சொற்றொடர்கள் தேர்வு</string>
+    <string name="onboarding_stage_encode_title">ஒலியை வடிவங்களாக மாற்றுகிறது</string>
+    <string name="onboarding_stage_encode_sub_ai_chip">AI சிப்பில் பேச்சு குறியாக்கி</string>
+    <string name="onboarding_stage_encode_sub_this_phone">இந்த போனில் பேச்சு குறியாக்கி</string>
+    <string name="onboarding_stage_train_title">உங்கள் தனிப்பட்ட மாதிரியை உருவாக்குகிறது</string>
+    <string name="onboarding_stage_train_sub">இந்த போனிலேயே பயிற்சி, கிளவுட் இல்லை</string>
+    <string name="onboarding_stage_validate_title">ஒவ்வொரு சொற்றொடரையும் சரிபார்க்கிறது</string>
+    <string name="onboarding_stage_validate_sub">பலவீனமான சொற்றொடர்கள் மீண்டும் பதிவு செய்யக் குறிக்கப்படும்</string>
+    <string name="onboarding_weak_summary">%1$d சொற்றொடர்களுக்கு மேலும் ஒரு முயற்சி தேவை</string>
+    <string name="onboarding_fix_now">இப்போதே சரிசெய்</string>
+    <string name="onboarding_learning_try">5 சோதனை சொற்றொடர்கள்</string>
+    <string name="onboarding_learning_error_title">கற்றலை முடிக்க முடியவில்லை</string>
+    <string name="onboarding_learning_error_body">உங்கள் பதிவுகள் பாதுகாப்பாக உள்ளன. மீண்டும் முயற்சிக்கவும்.</string>
+    <string name="onboarding_learning_not_enough">மாதிரியை உருவாக்க குறைந்தது 2 சொற்றொடர்களுக்கு தலா 2 பதிவுகள் தேவை.</string>
+    <string name="onboarding_back_to_record">பதிவுக்குத் திரும்பு</string>
+
+    <!-- 06 QuickTest -->
+    <string name="onboarding_qt_title">விரைவுச் சோதனை</string>
+    <string name="onboarding_qt_title_en_sub">Try your new voice model</string>
+    <string name="onboarding_qt_progress">%1$d / %2$d</string>
+    <string name="onboarding_qt_prompt">இந்த சொற்றொடரைக் கூறுங்கள்:</string>
+    <string name="onboarding_qt_checking">சரிபார்க்கிறது…</string>
+    <string name="onboarding_qt_matched">முதல் முறையிலேயே புரிந்தது</string>
+    <string name="onboarding_qt_missed">இந்த முறை பொருந்தவில்லை</string>
+    <string name="onboarding_qt_heard">கேட்டது: %1$s</string>
+    <string name="onboarding_qt_no_model">குரல் மாதிரி இன்னும் தயாராக இல்லை. முதலில் பயிற்சி அளிக்கவும்.</string>
+    <string name="onboarding_qt_ready_title">நீங்கள் தயார்</string>
+    <string name="onboarding_qt_ready_title_en_sub">You\'re ready</string>
+    <string name="onboarding_qt_summary">%2$d-இல் %1$d முதல் முறையிலேயே புரிந்தது</string>
+    <string name="onboarding_qt_finish">புரியுமைப் பயன்படுத்தத் தொடங்கு</string>
+</resources>
